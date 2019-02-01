@@ -10,7 +10,7 @@ This seed spreading robot will spread seeds according to the code given by user 
 Thus it reduces manual work a lot.
 ![](https://cdn.instructables.com/FGB/7Z6C/HHOFPDM2/FGB7Z6CHHOFPDM2.LARGE.jpg)
 
-2.) Driverless tractor:-The driverless tractor is very helps a lot to the farmer as sowing seeds is laborious manual process. Modern agriculture improved on that with seeding machines, which can cover more ground much faster than human.
+2.) _**Driverless tractor:-**_The driverless tractor is very helps a lot to the farmer as sowing seeds is laborious manual process. Modern agriculture improved on that with seeding machines, which can cover more ground much faster than human.
 However, these often use a scatter method that can be inaccurate and wasteful when seeds fall outside the optimal location. Effective seeding requires control over two variables :planting seeds at a correct depth, and spacing plants at appropriate distance apart to allow the optimal growth.These two requirements are fulfilled by this driverless tractor eaisly.
 
   
