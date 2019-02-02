@@ -58,7 +58,7 @@ https://www.cadac.com/en/cases/mechanisatie-haarlemmermeer/#
 *  [Four-row Pinpoint Seeder](https://www.youtube.com/watch?v=RdSCRx5G4Qs)
 *  [Corn Seed Planter Machine ](https://www.cornmachine.com/corn_seed_planter.html)
 
-	|produts mechanism|
+|produts mechanism|
 |---|---|
 |ardino|njn|
 	
