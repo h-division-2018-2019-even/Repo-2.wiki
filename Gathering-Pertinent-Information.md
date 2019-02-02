@@ -58,4 +58,77 @@ https://www.cadac.com/en/cases/mechanisatie-haarlemmermeer/#
 *  [Four-row Pinpoint Seeder](https://www.youtube.com/watch?v=RdSCRx5G4Qs)
 *  [Corn Seed Planter Machine ](https://www.cornmachine.com/corn_seed_planter.html)
 
+Actuators: DC motors, servo motors.	actuators required for designing the robotic system 	
+Sensors: sharp IR range sensors, black line sensors	 For Environment sensing	
+Arduino Mega	The Arduino Mega 2560 is a microcontroller board based on the ATmega2560.	https://www.googleadservices.com/pagead/aclk?sa=L&ai=DChcSEwiZjMzLsZ3gAhVMDCsKHVWwDEsYABADGgJzZg&ohost=www.google.co.in&cid=CAESEeD2cBGs0rgGsOX3P9gQtOGR&sig=AOD64_2hLtjZ0FiAN_rDtHwbSu6J40HufQ&ctype=5&q=&ved=0ahUKEwiLo8TLsZ3gAhUOT30KHZxiA-EQ9aACCNcB&adurl=
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+
+
+
+
+
+****Arduino mega****
+https://www.google.co.in/imgres?imgurl=https://store-cdn.arduino.cc/usa/catalog/product/cache/1/image/520x330/604a3538c15e081937dbfbd20aa60aad/a/0/a000067_featured_1_.jpg&imgrefurl=https://store.arduino.cc/usa/arduino-mega-2560-rev3&h=330&w=520&tbnid=orUU--jvew4krM:&q=arduino+Mega+used+for+which+purpose&tbnh=160&tbnw=252&usg=AI4_-kTbY6RQ-vP1rg-9XE9rniYG3TbMlQ&vet=1&docid=GcQtPfF4nu1abM&sa=X&ved=2ahUKEwiWjo36sJ3gAhWOXysKHTsBDkMQ9QEwAHoECAcQBg
+
+****Actuators: ****             
+List all the actuators currently present on FIREBIRD V robot and also the
+essential actuators required for designing the robotic system in your theme.
+A seed sowing robot requires the following list of actuators for its specified
+task
+Available on firebird
+• Servo motor (0-180’ rotation): required in the mechanism for
+controlling the position of the sensors.
+
+• DC motors: required for primary motion of the robot along the arena
+
+External Actuators:
+• Servo motors(0-360’ rotation) : required in the mechanism for rotation
+by a specific angle for dropping a single seed at a time
+
+
+****Environment sensing****
+Explain the functioning of environment sensing technique used by FIREBIRD V
+robot in your theme.
+
+• Line sensors: help the robot move across the arena along the line.
+The three line sensors give different reading on black and white surface as
+white reflects all of the light incident on it while black absorbs the light
+incident .a program can be written depending on this values of the sensors
+such   that  the   robot  moves  along  the  line  and  self  orients  itself  when   it
+deviates from the line.
+
+• Sharp IR range sensors: Depending on the values of the IR range sensors
+the operation of the different actuators can be controlled. IR range
+sensors give the distance of a surface depending on the angle of
+reception of the light and thus are more accurate than ordinary range
+sensors which give distance depending on the intensity of the received
+light.
+
+• IR proximity Sensors: The proximity sensors provided with the robot are
+used to maintain a safe distance from the thermocol sheet to prevent
+any damage to the arena.
+
+• Servo motors: Depending on the processors output and the program
+these actuators would be switched on or off.
+
+
+
+
 
