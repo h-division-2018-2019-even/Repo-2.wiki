@@ -59,8 +59,13 @@ User : Customers(Farmers)
 8. Detecting Obstacles
 
 ## Pair-wise Comparision Chart(PCC)
-|Objectives|
+|Objectives|Detecting Obstacles|User friendly|Capacity|Sow seeds of various types and sizes|Watering along with sowing|Total|
+|:-----|:-----|:-----|:-----|:-----|:------|:-----|
+|Detecting Obstacles|**|1|1|0|1|3|
+|User friendly|1|**|0|0|0|1|
+|Capacity|0|1|**|0|1|2|
+|Sow seeds of various types and sizes|1|1|1|**|1|4|
+|Watering along with sowing|1|1|1|0|**|3|
 
- 
 
- 
+
