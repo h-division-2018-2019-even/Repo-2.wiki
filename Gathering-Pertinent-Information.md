@@ -37,7 +37,7 @@ https://www.cadac.com/en/cases/mechanisatie-haarlemmermeer/#
 ## _**_DIY PROJECTS_**_
 
 
- * [E-Yantra](http://vaibhavtp.blogspot.com/p/e-yantra_1.html)
+* [E-Yantra](http://vaibhavtp.blogspot.com/p/e-yantra_1.html)
 *  [Automated seed sowing machine](https://www.youtube.com/watch?v=S0BFd1jPQEc)
 *  [Polyplanter](https://www.youtube.com/watch?v=NzM_rvYpsvc)
 *  [Mechanisatie Haarlemmermeer](https://www.cadac.com/en/cases/mechanisatie-haarlemmermeer/)
@@ -46,5 +46,11 @@ https://www.cadac.com/en/cases/mechanisatie-haarlemmermeer/#
 *  [Garden seed sower](https://www.imsersounifor.org/garden-seed-row-planter/garden-seed-row-planter-for-diy-planter-box/)
 *  [Great plains air pro meter](https://www.youtube.com/watch?v=7MQnxx_B1Qs)
 *  [Drill gardener to grow - EBRA](https://www.youtube.com/watch?v=TtXtRXgVX4g)
-*  
+*  [Peanut sowing machine](https://www.youtube.com/watch?v=ZOaMlt2wlh8)
+*  [Seed & fertiliser planter](https://www.farmersweekly.co.za/agri-technology/machinery-equipment/seed-fertiliser-planter-for-small-scale-users/)
+*  [Garden Seeder Planter](http://www.romaf.org/garden-seeder-planter/garden-seeder-planter-garden-seed-planter-home-design-ideas-and-2/)
+*  [vegetable onion carrot seeder](https://www.youtube.com/watch?v=fJ4n0c4ZXRU)
+*  [Four-row Pinpoint Seeder](https://www.youtube.com/watch?v=RdSCRx5G4Qs)
+*  [Corn Seed Planter Machine ](https://www.cornmachine.com/corn_seed_planter.html)
+
 
