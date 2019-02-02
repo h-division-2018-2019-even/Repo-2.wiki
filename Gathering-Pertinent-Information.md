@@ -58,9 +58,16 @@ https://www.cadac.com/en/cases/mechanisatie-haarlemmermeer/#
 *  [Four-row Pinpoint Seeder](https://www.youtube.com/watch?v=RdSCRx5G4Qs)
 *  [Corn Seed Planter Machine ](https://www.cornmachine.com/corn_seed_planter.html)
 
-|produts mechanism|
-|---|---|
-|ardino|njn|
+|Components or parts used | Mechanism /Working principle identified|Link|
+|---|---|---|
+|Arduino Mega	|The Arduino Mega 2560 is a microcontroller board based on the ATmega2560.|	https://www.googleadservices.com/pagead/aclk?sa=L&ai=DChcSEwiZjMzLsZ3gAhVMDCsKHVWwDEsYABADGgJzZg&ohost=www.google.co.in&cid=CAESEeD2cBGs0rgGsOX3P9gQtOGR&sig=AOD64_2hLtjZ0FiAN_rDtHwbSu6J40HufQ&ctype=5&q=&ved=0ahUKEwiLo8TLsZ3gAhUOT30KHZxiA-EQ9aACCNcB&adurl=|
+|Actuators: DC motors, servo motors.|	actuators required for designing the robotic system||
+|Sensors: sharp IR range sensors, black line sensors|	 For Environment sensing ||
+|Arduino Motor Shield|||
+|7805 voltage regulator|||
+|SensorHolder |||
+|TopBracket|||
+
 	
 		
 		
