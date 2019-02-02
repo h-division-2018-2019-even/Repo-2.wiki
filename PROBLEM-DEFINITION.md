@@ -16,7 +16,7 @@ Client : Neha mam
 |5. What should be the minimum amount of water it should hold?|
 |  |
 |6. How should it cost ?|
-|7. what is the depth for sowing the seeds?|
+|7. What is the depth for sowing the seeds?|
 |8. What should be the maximum range of the wireless controller? |
 |9. How long it should work? | 	Identify constraints |
 |10. What is the weight it should hold at once? |
@@ -44,7 +44,7 @@ Client : Neha mam
 |---|----|
 | Based on the types of lands used for sowing |  caterpillar track should be used instead of tyres |
 | Whether conditions will sowing the seeds | Highly durable material should be used in order to not degrade easily|
-| moisture content of the soil | it varies with the seed to be sowed | 
+| moisture content of the soil | It varies with the seed to be sowed | 
 | literacy of the person using it | It should be user friendly for the user|
 |The difficulty to plough the soil | It should be of high power |
 |Distance between two seeds | It varies with seeds and should be variable easily|
