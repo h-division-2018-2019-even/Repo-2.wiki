@@ -1,0 +1,21 @@
+| Questions such as | This question helps the designer to |
+|---|---|
+|1. Who is the user ?| 
+|2. What are the functions that are to be done by the robot?|
+|3. How many seeds should it leave at once?|
+|4. Should it be wireless?| Identify client's objective |
+|5. What should be the minimum amount of water it should hold?|
+|  |
+|6. How should it cost ?|
+|7. what is the depth for sowing the seeds?|
+|8. What should be the maximum range of the wireless controller? |
+|9. How long it should work? | 	Identify constraints |
+|10. What is the weight it should hold at once? |
+|11. How many lanes should it work at once?|
+||
+|12. What should be the mode of interaction with the operater? |
+|13. should it also show the number of seeds sowed?|
+|14. Should it sense the moisture level in the soil? |
+|15. Should it give an alert and stop if there is an obstacle?|
+|16. What all other data should store with it?|
+ 
