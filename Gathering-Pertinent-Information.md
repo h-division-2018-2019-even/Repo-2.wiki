@@ -87,7 +87,7 @@ Arduino is an open-source electronics platform based on easy-to-use hardware and
 https://store-cdn.arduino.cc/usa/catalog/product/cache/1/image/75x/f8876a31b63532bbba4e781c30024a0a/a/0/a000066_back_1_1.jpg
 		
 
-•###  DC Motors:
+•### DC Motors:
 
 A DC motor is any of a class of rotary electrical machines that converts direct current electrical energy into mechanical energy.A DC motor is any of a class of rotary electrical machines that converts direct current electrical energy into mechanical energy. The most common types rely on the forces produced by magnetic fields. Nearly all types of DC motors have some internal mechanism, either electromechanical or electronic, to periodically change the direction of current flow in part of the motor. 
 Required for primary motion of the robot along the arena.
@@ -135,11 +135,11 @@ The official Arduino motor driver. The system uses a L298P IC and has a 2A curre
 https://camo.githubusercontent.com/6fd6d160c6f447a08dc1221a1f99ebdff1a29bfc/68747470733a2f2f6279676761726f626f742e73652f77702d636f6e74656e742f75706c6f6164732f323031352f30352f736869656c642d6d6f746f722d72332d312d312e6a7067
 
 
-_***** Jumper Wires:****_
+### _ Jumper Wires
 Jumper wires are simply wires that have connector pins at each end, allowing them to be used to connect two points to each other without soldering.A jump wire (also known as jumper, jumper wire, jumper cable, DuPont wire, or DuPont cable – named for one manufacturer of them) is an electrical wire, or group of them in a cable, with a connector or pin at each end (or sometimes without them – simply "tinned"), which is normally used to interconnect the components of a breadboard or other prototype or test circuit, internally or with other equipment or components, without soldering.
 https://camo.githubusercontent.com/24493acf62e6299849d46f38fa8565db97c53c53/68747470733a2f2f7777772e6578706c6f72696e6761726475696e6f2e636f6d2f77702d636f6e74656e742f75706c6f6164732f323031332f30352f34353034302d6473636e303632342d343030783330302e6a7067
 
-_***** Bread board :****_
+### _Bread board :_
 It is a construction base for prototyping of electronics. This makes it easy to use for creating temporary prototypes and experimenting with circuit design.A breadboard is a construction base for prototyping of electronics. Originally it was literally a bread board, a polished piece of wood used for slicing bread. In the 1970s the solderless breadboard (a.k.a. plugboard, a terminal array board) became available and nowadays the term "breadboard" is commonly used to refer to these.
 https://camo.githubusercontent.com/8699a05ccfc507e40f4034302ebe8db9a257d67b/68747470733a2f2f63646e2d73686f702e61646166727569742e636f6d2f393730783732382f36342d30302e6a7067
 
@@ -151,3 +151,14 @@ https://camo.githubusercontent.com/1f46fa863b54d33e6eb721cd9b8cb5c7b1c0f8be/6874
 It is a two-lead semiconductor light source. light-emitting diode (LED) is a two-lead semiconductor light source. It is a p–n junction diode that emits light when activated. When a suitable current is applied to the leads, electrons are able to recombine with electron holes within the device, releasing energy in the form of photons. This effect is called electroluminescence, and the color of the light (corresponding to the energy of the photon) is determined by the energy band gap of the semiconductor. LEDs are typically small (less than 1 mm2) and integrated optical components may be used to shape the radiation pattern.
 https://camo.githubusercontent.com/4fd95c91bc42c60d527157071135738f6b4113ef/68747470733a2f2f6163746976656461726b2e66696c65732e776f726470726573732e636f6d2f323031322f31302f6c65642d6c69676874732d342e6a70673f773d363430
 
+## cost
+|components|cost|
+|---|---|
+|Arduino UNO|	450.00|
+|Arduino motor shield r3|450|
+|Stepper motor	|947|
+|Servo motor|	300|
+|Jumper wires	|30|
+|Breadboard	|78|
+|Wheels	|295|
+|LED lights	|30|
