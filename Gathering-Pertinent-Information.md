@@ -13,6 +13,11 @@ Thus it reduces manual work a lot.
 2.) _**Driverless tractor:-**_The driverless tractor is very helps a lot to the farmer as sowing seeds is laborious manual process. Modern agriculture improved on that with seeding machines, which can cover more ground much faster than human.
 However, these often use a scatter method that can be inaccurate and wasteful when seeds fall outside the optimal location. Effective seeding requires control over two variables :planting seeds at a correct depth, and spacing plants at appropriate distance apart to allow the optimal growth.These two requirements are fulfilled by this driverless tractor eaisly.
 
+![](https://fm.cnbc.com/applications/cnbc.com/resources/img/editorial/2016/09/14/103940100-case_driverless_tractor.530x298.jpg?v=1473868020)
+   
+ https://www.wideopencountry.com/driverless-machine-tractor-future/
+  
+
 3.)**Cataya conventional seed driller:-**
  The Cataya conventional gravity, harrow-mounted seed drill offers professional farms the ideal machine for mulch sowing or working after the plough. The Cataya is available as either the Special or Super in a working width of 3 m. The Cataya Special has a seed hopper capacity of 650 l and can, thanks to a hopper extension, be increased to 850
 Due to its easy pulling and its working widths of 8 m to 15 m, the Citan trailed seed drill easily gets over the acres. With its 4,600 l and 8,800 l hopper capacities, the Citan provides farmers with enormous efficiency, ideal for use on large farms with short sowing time windows.
