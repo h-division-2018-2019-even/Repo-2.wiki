@@ -37,10 +37,13 @@ https://www.cadac.com/en/cases/mechanisatie-haarlemmermeer/#
 ## _**_DIY PROJECTS_**_
 
 
-1. http://vaibhavtp.blogspot.com/p/e-yantra_1.html
-2. https://www.youtube.com/watch?v=NzM_rvYpsvc
-3. https://www.youtube.com/watch?v=S0BFd1jPQEc
-4. https://www.youtube.com/watch?v=WrZan4B8KQQ
-5.https://www.cadac.com/en/cases/mechanisatie-haarlemmermeer/
+ * [E-Yantra](http://vaibhavtp.blogspot.com/p/e-yantra_1.html)
+*  [Automated seed sowing machine](https://www.youtube.com/watch?v=S0BFd1jPQEc)
+*  [Polyplanter](https://www.youtube.com/watch?v=NzM_rvYpsvc)
+*  [Mechanisatie Haarlemmermeer](https://www.cadac.com/en/cases/mechanisatie-haarlemmermeer/)
+*  [ perani Yantra](https://www.youtube.com/watch?v=CFmrBOMLz9g)
+*  [Manual seed sower](http://fivegallonideas.com/plant-seeds-without-hurting-back/)
+*  [Garden seed sower](https://www.imsersounifor.org/garden-seed-row-planter/garden-seed-row-planter-for-diy-planter-box/)
+*  [Great plains air pro meter](https://www.youtube.com/watch?v=7MQnxx_B1Qs)
 
 
