@@ -26,7 +26,7 @@ User : Customers(Farmers)
 |12. what is the storage capacity that the bot should have?|
 ||
 |13. Whether the bot should sense and intimate after sowing all its seeds|
-|14. should it also show the number of seeds sowed?| Establish functions |
+|14. Should it also show the number of seeds sowed?| Establish functions |
 |15. Should it sense the moisture level in the soil? |
 |16. Should it give an alert and stop if there is an obstacle?|
 |17. Whether the bot should work on single type of soil|
@@ -66,6 +66,47 @@ User : Customers(Farmers)
 |Capacity|0|1|**|0|1|2|
 |Sow seeds of various types and sizes|1|1|1|**|1|4|
 |Watering along with sowing|1|1|1|0|**|3|
+
+## Decreasing order of Objectives:
+1.User friendly\
+2.Capacity\
+3.Detecting Obstacles\
+4.Watering along with sowing\
+5.Sow seeds of various types and sizes
+
+## Problem definition version 1.1:
+
+The main objective of bot is that it should sow seeds of various types and sizes and watering should be done after sowing each seed.The bot even should detect the obstacles and it's capacity should be more.It should be portable. 
+
+## Constraints
+1.Cost of bot should be within Rs.4000/-\
+2.The bot should work continuously for three hours.\
+3.Bot should work on minimum two types of soils.\
+4.Weight of the bot should not be more than 4 kg.
+
+## Problem definition version 1.2:
+
+The main objective of bot is that it should sow seeds of various types and sizes and watering should be done after sowing each seed.The bot even should detect the obstacles and it's capacity should be more.It should be portable.The cost bot must be within Rs.4000/- and The bot should work for continuously for three hours.The bot should work on minimum two types of soils and weight of bot must not exceed 4 kg.
+
+## Functions:
+
+1.Digging and sowing at a time\
+2.The bot Covers the area sowed with sand after sowing each seed along with Watering it\
+3.The bot shows the details of number of seeds sowed
+
+## Problem definition version 1.3:
+
+The main objective of bot is that it should sow seeds of various types and sizes and watering should be done after sowing each seed.The bot even should detect the obstacles and it's capacity should be more.It should be portable.The cost bot must be within Rs.4000/- and The bot should work for continuously for three hours.The bot should work on minimum two types of soils and weight of bot must not exceed 4 kg.The bot performs digging and sowing simultaneously and the bot Covers the area sowed with sand after sowing each seed along with Watering it.The bot even shows the details of number of seeds sowed.
+
+
+
+
+
+
+
+
+
+
 
 
 
