@@ -14,7 +14,7 @@
 |11. How many lanes should it work at once?|
 ||
 |12. What should be the mode of interaction with the operater? |
-|13. should it also show the number of seeds sowed?|
+|13. should it also show the number of seeds sowed?| Establish functions |
 |14. Should it sense the moisture level in the soil? |
 |15. Should it give an alert and stop if there is an obstacle?|
 |16. What all other data should store with it?|
