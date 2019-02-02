@@ -60,13 +60,26 @@ https://www.cadac.com/en/cases/mechanisatie-haarlemmermeer/#
 
 |Components or parts used | Mechanism /Working principle identified|Link|
 |---|---|---|
-|Arduino Mega	|The Arduino Mega 2560 is a microcontroller board based on the ATmega2560.|	https://www.googleadservices.com/pagead/aclk?sa=L&ai=DChcSEwiZjMzLsZ3gAhVMDCsKHVWwDEsYABADGgJzZg&ohost=www.google.co.in&cid=CAESEeD2cBGs0rgGsOX3P9gQtOGR&sig=AOD64_2hLtjZ0FiAN_rDtHwbSu6J40HufQ&ctype=5&q=&ved=0ahUKEwiLo8TLsZ3gAhUOT30KHZxiA-EQ9aACCNcB&adurl=|
-|Actuators: DC motors, servo motors.|	actuators required for designing the robotic system||
-|Sensors: sharp IR range sensors, black line sensors|	 For Environment sensing ||
-|Arduino Motor Shield|||
+|Arduino UNO	|A micro-controller based on the ATmega328.|https://store.arduino.cc/usa/arduino-uno-rev3|	sa=L&ai=DChcSEwiZjMzLsZ3gAhVMDCsKHVWwDEsYABADGgJzZg&ohost=www.google.co.in&cid=CAESEeD2cBGs0rgGsOX3P9gQtOGR&sig=AOD64_2hLtjZ0FiAN_rDtHwbSu6J40HufQ&ctype=5&q=&ved=0ahUKEwiLo8TLsZ3gAhUOT30KHZxiA-EQ9aACCNcB&adurl=|
+|Servo motors.|	Actuators required for designing the robotic system||
+| DC motors|||
+| Sharp IR range sensors, | For Environment sensing ||
+|Black line sensors|||
+|Arduino Motor Shield|https://www.amazon.in/Simple-Labs-SLAEX039-Shield-Arduino/dp/B00K2Z3GAE/ref=sr_1_3?ie=UTF8&qid=1535568146&sr=8-3&keywords=arduino+motor+shield||
 |7805 voltage regulator|||
 |SensorHolder |||
 |TopBracket|||
+|Jumper wires|	Conductive property|	http://blog.sparkfuneducation.com/what-is-jumper-wire|
+|Wires	|Conductive property	|http://www.kei-ind.com/products-solution/|
+|Bread board|	Free circuit platform|	https://learn.sparkfun.com/tutorials/how-to-use-a-breadboard|
+|Wheels|	Mobility|	https://www.4wheelparts.com/truck-rims-for-suv-trucks.aspx|
+|LED lights|	Electric energy to light|	https://en.wikipedia.org/wiki/Light-emitting_diode|
+|Stepper motor	|It works on the principle of electromagnetism and moves in steps rather than moving continuously|	http://www.wikiforu.com/2011/11/stepper-motor-construction-working-and.html [32]|
+|Solder	|Soldering is a process of joining metals or wires by using a metal of a low melting point|	http://metalworkinginfo.blogspot.com/p/principles-and-techniques-in-soldering.html [34]|
+|Switches|	It controls the circuits by opening and closing the circuits when needed||
+|AA rechargeable batteries	|converts chemical energy into electrical energy|	https://www.amazon.in/Duracell-Batteries-Rechargeable-Precharged-2400mAh/dp/B00FVXT3TK|
+|Arduino IDE	|Used to program the Arduino chip|	https://www.arduino.cc/en/Main/Software [33]|
+
 
 	
 		
@@ -90,8 +103,6 @@ https://www.cadac.com/en/cases/mechanisatie-haarlemmermeer/#
 
 
 
-****Arduino mega****
-https://www.google.co.in/imgres?imgurl=https://store-cdn.arduino.cc/usa/catalog/product/cache/1/image/520x330/604a3538c15e081937dbfbd20aa60aad/a/0/a000067_featured_1_.jpg&imgrefurl=https://store.arduino.cc/usa/arduino-mega-2560-rev3&h=330&w=520&tbnid=orUU--jvew4krM:&q=arduino+Mega+used+for+which+purpose&tbnh=160&tbnw=252&usg=AI4_-kTbY6RQ-vP1rg-9XE9rniYG3TbMlQ&vet=1&docid=GcQtPfF4nu1abM&sa=X&ved=2ahUKEwiWjo36sJ3gAhWOXysKHTsBDkMQ9QEwAHoECAcQBg
 
 ****Actuators: ****             
 List all the actuators currently present on FIREBIRD V robot and also the
