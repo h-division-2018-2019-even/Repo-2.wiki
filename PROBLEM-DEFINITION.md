@@ -1,3 +1,12 @@
+# Case Study
+Need Statement : Seed Sowing Bot
+
+Designers : Anish Mahajan ,Amogh Nikam, Abhay Ambekar, Charani
+
+Client : Neha mam
+
+## Table 1 :- Questions
+
 | Questions such as | This question helps the designer to |
 |---|---|
 |1. Who is the user ?| 
@@ -18,4 +27,6 @@
 |14. Should it sense the moisture level in the soil? |
 |15. Should it give an alert and stop if there is an obstacle?|
 |16. What all other data should store with it?|
+
+
  
