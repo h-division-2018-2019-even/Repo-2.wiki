@@ -24,3 +24,39 @@ http://www.compasstractors.co.uk/wp-content/uploads/2018/01/avant.jpg
 4.)**Mechanisatie Haarlemmermeer:-**
 https://www.cadac.com/en/cases/mechanisatie-haarlemmermeer/#
 
+
+
+
+
+
+
+_**_DIY PROJECTS_**_
+
+
+1.) E-YANTRA
+http://4.bp.blogspot.com/-lNuuJyu9WK0/VJgvTylHpfI/AAAAAAAAAlg/DxKivOl73Nc/s1600/IMG_0148(1).JPG
+A seed sowing robot is an autonomous seed sowing machine as its name
+implies .due to the increasing population the land available for agriculture is
+rapidly diminishing, thus reducing the agricultural productivity. Today it has
+become necessary to increase the agricultural productivity of India, to meet the
+increasing demand of the ever increasing population 
+
+Building Modules:
+• Sensors: sharp IR range sensors, black line sensors
+• Actuators: DC motors, servo motors.
+• Power supply
+• Signal conditioning  unit(ADC etc)
+•  processing unit
+
+Actuators:
+A seed sowing robot requires the following list of actuators for its specified
+task
+• Servo motor (0-180’ rotation): required in the mechanism for
+controlling the position of the sensors.
+
+• DC motors: required for primary motion of the robot along the arena
+
+External Actuators:
+• Servo motors(0-360’ rotation) : required in the mechanism for rotation
+by a specific angle for dropping a single seed at a time
+
