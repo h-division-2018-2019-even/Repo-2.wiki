@@ -20,6 +20,7 @@ In addition, the Citan, with 12 m and 15 m working width, feature, as standard, 
 
 
 http://www.compasstractors.co.uk/wp-content/uploads/2018/01/AD-pack-top-seed.jpg
+http://www.compasstractors.co.uk/wp-content/uploads/2018/01/avant.jpg
 4.)**Mechanisatie Haarlemmermeer:-**
 https://www.cadac.com/en/cases/mechanisatie-haarlemmermeer/#
 
