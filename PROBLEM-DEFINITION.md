@@ -22,11 +22,21 @@ Client : Neha mam
 |10. What is the weight it should hold at once? |
 |11. How many lanes should it work at once?|
 ||
-|12. What should be the mode of interaction with the operater? |
+|12. What should be the mode of interaction with the operator? |
 |13. should it also show the number of seeds sowed?| Establish functions |
 |14. Should it sense the moisture level in the soil? |
 |15. Should it give an alert and stop if there is an obstacle?|
 |16. What all other data should store with it?|
 
+# Seed Sowing Bot
+
+## Objectives
+1. Durable to hard hits
+2. Waterproof 
+3. High capacity of container
+4. User friendly
+5. Sow varies types and size of seeds 
+6. water at the same time
+7. All terrain movable
 
  
