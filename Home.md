@@ -36,7 +36,7 @@ _**_DIY PROJECTS_**_
 
 
 1.) E-YANTRA
-http://4.bp.blogspot.com/-lNuuJyu9WK0/VJgvTylHpfI/AAAAAAAAAlg/DxKivOl73Nc/s1600/IMG_0148(1).JPG
+![](http://4.bp.blogspot.com/-lNuuJyu9WK0/VJgvTylHpfI/AAAAAAAAAlg/DxKivOl73Nc/s1600/IMG_0148(1).JPG)
 
 A seed sowing robot is an autonomous seed sowing machine as its name
 implies .due to the increasing population the land available for agriculture is
