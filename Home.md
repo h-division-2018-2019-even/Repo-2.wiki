@@ -19,7 +19,7 @@ Due to its easy pulling and its working widths of 8 m to 15 m, the Citan trailed
 In addition, the Citan, with 12 m and 15 m working width, feature, as standard, a 3-section pressurised tank that enables the placement of fertiliser into the seed furrow as well.
 
 ![](http://www.compasstractors.co.uk/wp-content/uploads/2018/01/AD-pack-top-seed.jpg)
-                               ![](http://www.compasstractors.co.uk/wp-content/uploads/2018/01/avant.jpg)
+            ![](http://www.compasstractors.co.uk/wp-content/uploads/2018/01/avant.jpg)
 
 
 4.)**Lettuce Bot:-**“Lettuce Bot” rolls through crops, terminates weeds it visually identifies.
@@ -37,33 +37,9 @@ https://www.cadac.com/en/cases/mechanisatie-haarlemmermeer/#
 ## _**_DIY PROJECTS_**_
 
 
-1.) E-YANTRA
-      
+1. http://vaibhavtp.blogspot.com/p/e-yantra_1.html
+2. https://www.youtube.com/watch?v=NzM_rvYpsvc
+3. https://www.youtube.com/watch?v=S0BFd1jPQEc
+4. https://www.youtube.com/watch?v=WrZan4B8KQQ
 
-A seed sowing robot is an autonomous seed sowing machine as its name
-implies .due to the increasing population the land available for agriculture is
-rapidly diminishing, thus reducing the agricultural productivity. Today it has
-become necessary to increase the agricultural productivity of India, to meet the
-increasing demand of the ever increasing population 
-![](http://4.bp.blogspot.com/-lNuuJyu9WK0/VJgvTylHpfI/AAAAAAAAAlg/DxKivOl73Nc/s1600/IMG_0148(1).JPG)
-   
-
-Building Modules:
-   *     Sensors: sharp IR range sensors, black line sensors
-   *     Actuators: DC motors, servo motors.
-   *     Power supply
-   *     Signal conditioning  unit(ADC etc) 
-   *     processing unit
-
-Actuators:
-A seed sowing robot requires the following list of actuators for its specified
-task
-• Servo motor (0-180’ rotation): required in the mechanism for
-controlling the position of the sensors.
-
-• DC motors: required for primary motion of the robot along the arena
-
-External Actuators:
-• Servo motors(0-360’ rotation) : required in the mechanism for rotation
-by a specific angle for dropping a single seed at a time
 
