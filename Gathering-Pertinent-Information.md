@@ -82,14 +82,15 @@ https://www.cadac.com/en/cases/mechanisatie-haarlemmermeer/#
 
 Arduino is an open-source electronics platform based on easy-to-use hardware and software. Arduino boards are able to read inputs. Arduino Uno is a microcontroller board based on the ATmega328P (datasheet). It has 14 digital input/output pins (of which 6 can be used as PWM outputs), 6 analog inputs, a 16 MHz quartz crystal, a USB connection, a power jack, an ICSP header and a reset button. It contains everything needed to support the microcontroller; simply connect it to a computer with a USB cable or power it with a AC-to-DC adapter or battery to get started.. You can tinker with your UNO without worring too much about doing something wrong, worst case scenario you can replace the chip for a few dollars and start over again. "Uno" means one in Italian and was chosen to mark the release of Arduino Software (IDE) 1.0. The Uno board and version 1.0 of Arduino Software (IDE) were the reference versions of Arduino, now evolved to newer releases. The Uno board is the first in a series of USB Arduino boards, and the reference model for the Arduino platform; for an extensive list of current, past or outdated boards see the Arduino index of boards. You can find here your board warranty informations. Getting Started You can find in the Getting Started section all the information you need to configure your board, use the Arduino Software (IDE), and start tinker with coding and electronics [16]
 
-https://store-cdn.arduino.cc/usa/catalog/product/cache/1/image/75x/f8876a31b63532bbba4e781c30024a0a/a/0/a000066_back_1_1.jpg
+![](https://store-cdn.arduino.cc/usa/catalog/product/cache/1/image/75x/f8876a31b63532bbba4e781c30024a0a/a/0/a000066_back_1_1.jpg)
 		
 
 ### •DC Motors:
 
 A DC motor is any of a class of rotary electrical machines that converts direct current electrical energy into mechanical energy.A DC motor is any of a class of rotary electrical machines that converts direct current electrical energy into mechanical energy. The most common types rely on the forces produced by magnetic fields. Nearly all types of DC motors have some internal mechanism, either electromechanical or electronic, to periodically change the direction of current flow in part of the motor. 
 Required for primary motion of the robot along the arena.
-https://camo.githubusercontent.com/37799cb3ed36b22e9576fbfe2e773428c6f4b9bd/68747470733a2f2f7777772e6d6f74696f6e64796e616d6963732e636f6d2e61752f696d616765732f6d61676963746f6f6c626f785f63616368652f38303534336339313865643035626130393134356261353666346233363531662f332f302f33303235392f6f726967696e616c2f323432393838393939382f7573655f6d6f72655f6973682e6a7067
+
+![DC Motors](https://images-na.ssl-images-amazon.com/images/I/415or1u8k0L.jpg)
 
 ###External Actuators:
 ### •Servo Motors:_
