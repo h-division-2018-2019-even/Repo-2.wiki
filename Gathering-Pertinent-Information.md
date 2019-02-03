@@ -59,7 +59,7 @@ In addition, the Citan, with 12 m and 15 m working width, feature, as standard, 
 |4.| DC motors|It works on the principle that current carrying conductors experience motion inside a magnetic field|	https://www.electricaleasy.com/2014/01/basic-working-of-dc-motor.html [35]|
 |5.| Sharp IR range sensors, | For Environment sensing |https://www.googleadservices.com/pagead/aclk?sa=L&ai=DChcSEwifsomOtZ_gAhWEj48KHZ1PC-sYABAIGgJzYg&ohost=www.google.com&cid=CAESEeD2bf28s6bBvgL1unEmVZiH&sig=AOD64_2WTHia_EsBvqnD0SfyQHfm6HcyLA&ctype=5&q=&ved=0ahUKEwiCzYGOtZ_gAhWIpI8KHaLMDooQ9aACCEM&adurl=|
 |6.|Black line sensors|| https://dir.indiamart.com/impcat/line-following-sensor.html|
-|7.|Arduino Motor Shield|https://www.amazon.in/Simple-Labs-SLAEX039-Shield-Arduino/dp/B00K2Z3GAE/ref=sr_1_3?ie=UTF8&qid=1535568146&sr=8-3&keywords=arduino+motor+shield||
+|7.|Arduino Motor Shield||https://www.amazon.in/Simple-Labs-SLAEX039-Shield-Arduino/dp/B00K2Z3GAE/ref=sr_1_3?ie=UTF8&qid=1535568146&sr=8-3&keywords=arduino+motor+shield||
 |8.|7805 voltage regulator||https://www.amazon.in/Electrobot-L7805Cv-Lm7805-Voltage-Regulator/dp/B071YMKC76?tag=googinhydr18418-21|
 |9.|Jumper wires|	Conductive property|	http://blog.sparkfuneducation.com/what-is-jumper-wire|
 |10.|Wires	|Conductive property	|http://www.kei-ind.com/products-solution/|
