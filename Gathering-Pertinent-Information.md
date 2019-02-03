@@ -100,7 +100,7 @@ Arduino is an open-source electronics platform based on easy-to-use hardware and
 A DC motor is any of a class of rotary electrical machines that converts direct current electrical energy into mechanical energy.A DC motor is any of a class of rotary electrical machines that converts direct current electrical energy into mechanical energy. The most common types rely on the forces produced by magnetic fields. Nearly all types of DC motors have some internal mechanism, either electromechanical or electronic, to periodically change the direction of current flow in part of the motor. 
 Required for primary motion of the robot along the arena.
 
-!(https://images-na.ssl-images-amazon.com/images/I/415or1u8k0L.jpg)
+![](https://images-na.ssl-images-amazon.com/images/I/415or1u8k0L.jpg)
 
       Fig.7 DC Motors[7]
 
@@ -115,7 +115,7 @@ Simple to control - using logic level pulses from a microcontroller or a dedicat
  required in the mechanism for rotation
 by a specific angle for dropping a single seed at a time
 
-!(https://www.rhydolabz.com/bmz_cache/e/e1439cfc15e4e7e3c4603767e207c13b.image.317x317.jpg)
+![](https://www.rhydolabz.com/bmz_cache/e/e1439cfc15e4e7e3c4603767e207c13b.image.317x317.jpg)
 
      Fig.8 Servo Motors[8] 
 
@@ -139,7 +139,7 @@ reception of the light and thus are more accurate than ordinary range
 sensors which give distance depending on the intensity of the received
 light.
 
-![Sharp IR Range Sensors](https://rukminim1.flixcart.com/image/832/832/learning-toy/z/j/5/ir-proximity-sensor-for-line-follower-adraxx-original-imaer7pygmqrcnka.jpeg?q=70)
+![](https://rukminim1.flixcart.com/image/832/832/learning-toy/z/j/5/ir-proximity-sensor-for-line-follower-adraxx-original-imaer7pygmqrcnka.jpeg?q=70)
 
      Fig.9 Sharp IR Range Sensors[9]
 
@@ -148,42 +148,42 @@ light.
 used to maintain a safe distance from the thermocol sheet to prevent
 any damage to the arena.
 
-![IR proximity Sensors](https://aws.robu.in/wp-content/uploads/magictoolbox_cache/cf3e6ec01aac7cb79461bcfe9d0d075e/7/7/7748/thumb450x450/4222930034/robu-2-1.jpg)
+![](https://aws.robu.in/wp-content/uploads/magictoolbox_cache/cf3e6ec01aac7cb79461bcfe9d0d075e/7/7/7748/thumb450x450/4222930034/robu-2-1.jpg)
 
       Fig.10 IR Proximitry Sensors[10] 
 
 ### Arduino Motor Shield R3 :
 The official Arduino motor driver. The system uses a L298P IC and has a 2A current limit per channel which makes the total capacity of 4A. Operating voltage for the shield is between 5 to 12 V.[66]
 
-![Arduino Motor shield R3](https://www.rhydolabz.com/images/medium/2124_MED.jpg)
+![](https://www.rhydolabz.com/images/medium/2124_MED.jpg)
 
        Fig.11 Arduino Motor Shield
 
 ### Jumper Wires
 Jumper wires are simply wires that have connector pins at each end, allowing them to be used to connect two points to each other without soldering.A jump wire (also known as jumper, jumper wire, jumper cable, DuPont wire, or DuPont cable – named for one manufacturer of them) is an electrical wire, or group of them in a cable, with a connector or pin at each end (or sometimes without them – simply "tinned"), which is normally used to interconnect the components of a breadboard or other prototype or test circuit, internally or with other equipment or components, without soldering.
 
-![Jumper Wires](https://images-na.ssl-images-amazon.com/images/I/71PUQizDRzL._SX522_.jpg)
+![](https://images-na.ssl-images-amazon.com/images/I/71PUQizDRzL._SX522_.jpg)
 
        Fig .12 Jumper Wires[12]
 
 ## **Bread board:**
 It is a construction base for prototyping of electronics. This makes it easy to use for creating temporary prototypes and experimenting with circuit design.A breadboard is a construction base for prototyping of electronics. Originally it was literally a bread board, a polished piece of wood used for slicing bread. In the 1970s the solderless breadboard (a.k.a. plugboard, a terminal array board) became available and nowadays the term "breadboard" is commonly used to refer to these.
       
-![Breadboard](https://images-na.ssl-images-amazon.com/images/I/71QDkDW3lsL._SL1250_.jpg)
+![](https://images-na.ssl-images-amazon.com/images/I/71QDkDW3lsL._SL1250_.jpg)
 
       Fig.13 Breadboard[13]
 
 ### **Wheels:**
 A wheel is a circular block of a hard and durable material at whose center has been bored a circular hole through which is placed an axle bearing about which the wheel rotates when a moment is applied by torque to the wheel about its axis. A wheel can offer advantages in traversing irregular surfaces if the wheel radius is sufficiently large compared to the irregularities.[79]
 
-![Wheels](https://robokits.co.in/bmz_cache/d/dc3be0ef8c0c81b9d8ff7e1e61331223.image.350x262.jpg)
+![](https://robokits.co.in/bmz_cache/d/dc3be0ef8c0c81b9d8ff7e1e61331223.image.350x262.jpg)
 
       Fig.14 Wheels[14]
 
 ### LED Lights:
 It is a two-lead semiconductor light source. light-emitting diode (LED) is a two-lead semiconductor light source. It is a p–n junction diode that emits light when activated. When a suitable current is applied to the leads, electrons are able to recombine with electron holes within the device, releasing energy in the form of photons. This effect is called electroluminescence, and the color of the light (corresponding to the energy of the photon) is determined by the energy band gap of the semiconductor. LEDs are typically small (less than 1 mm2) and integrated optical components may be used to shape the radiation pattern.
 
-![LED Lights](https://images-na.ssl-images-amazon.com/images/I/316lfqtujYL.jpg)
+![](https://images-na.ssl-images-amazon.com/images/I/316lfqtujYL.jpg)
 
        Fig.15 LED Lights[15]
 
