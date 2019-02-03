@@ -5,7 +5,7 @@ As you all know that agriculture is the backbone of India and it plays important
 
 ## Existing solutions
 ### Some of existing solutions to the given problem are mentioned below:-
-**1.The Spreading Robot:-**
+**1.The Seed Spreading Robot:-**
 This seed spreading robot will spread seeds according to the code given by user basically,the way that it is working is that it engages the seed spreader, travels towards the far fence and counts the number of motor rotations it takes to get there.Once it is within a few inches of the wall it detects the wall or fence and turns automatically and proceeds futher.
 Thus it reduces manual work a lot.
 ![](https://cdn.instructables.com/FGB/7Z6C/HHOFPDM2/FGB7Z6CHHOFPDM2.LARGE.jpg)
