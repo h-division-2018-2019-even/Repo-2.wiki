@@ -58,36 +58,34 @@ https://www.cadac.com/en/cases/mechanisatie-haarlemmermeer/#
 *  [Four-row Pinpoint Seeder](https://www.youtube.com/watch?v=RdSCRx5G4Qs)
 *  [Corn Seed Planter Machine ](https://www.cornmachine.com/corn_seed_planter.html)
 
-|Components or parts used | Mechanism /Working principle identified|Link|
-|---|---|---|
-|Arduino UNO	|A micro-controller based on the ATmega328.|https://store.arduino.cc/usa/arduino-uno-rev3|	sa=L&ai=DChcSEwiZjMzLsZ3gAhVMDCsKHVWwDEsYABADGgJzZg&ohost=www.google.co.in&cid=CAESEeD2cBGs0rgGsOX3P9gQtOGR&sig=AOD64_2hLtjZ0FiAN_rDtHwbSu6J40HufQ&ctype=5&q=&ved=0ahUKEwiLo8TLsZ3gAhUOT30KHZxiA-EQ9aACCNcB&adurl=|
-|Arduino IDE	|Used to program the Arduino chip|	https://www.arduino.cc/en/Main/Software [33]|
-|Servo motors.|	Actuators required for designing the robotic system||
-| DC motors|It works on the principle that current carrying conductors experience motion inside a magnetic field|	https://www.electricaleasy.com/2014/01/basic-working-of-dc-motor.html [35]|
-| Sharp IR range sensors, | For Environment sensing ||
-|Black line sensors|||
-|Arduino Motor Shield|https://www.amazon.in/Simple-Labs-SLAEX039-Shield-Arduino/dp/B00K2Z3GAE/ref=sr_1_3?ie=UTF8&qid=1535568146&sr=8-3&keywords=arduino+motor+shield||
-|7805 voltage regulator|||
-|SensorHolder |||
-|TopBracket|||
-|Jumper wires|	Conductive property|	http://blog.sparkfuneducation.com/what-is-jumper-wire|
-|Wires	|Conductive property	|http://www.kei-ind.com/products-solution/|
-|Bread board|	Free circuit platform|	https://learn.sparkfun.com/tutorials/how-to-use-a-breadboard|
-|Wheels|	Mobility|	https://www.4wheelparts.com/truck-rims-for-suv-trucks.aspx|
-|LED lights|	Electric energy to light|	https://en.wikipedia.org/wiki/Light-emitting_diode|
-|Stepper motor	|It works on the principle of electromagnetism and moves in steps rather than moving continuously|	http://www.wikiforu.com/2011/11/stepper-motor-construction-working-and.html [32]|
-
-|
+|Sl.No|Components or parts used | Mechanism /Working principle identified|Links|
+|-|---|---|---|
+|1.|Arduino UNO	|A micro-controller based on the ATmega328.|https://store.arduino.cc/usa/arduino-uno-rev3|	sa=L&ai=DChcSEwiZjMzLsZ3gAhVMDCsKHVWwDEsYABADGgJzZg&ohost=www.google.co.in&cid=CAESEeD2cBGs0rgGsOX3P9gQtOGR&sig=AOD64_2hLtjZ0FiAN_rDtHwbSu6J40HufQ&ctype=5&q=&ved=0ahUKEwiLo8TLsZ3gAhUOT30KHZxiA-EQ9aACCNcB&adurl=|
+|2.|Arduino IDE	|Used to program the Arduino chip|	https://www.arduino.cc/en/Main/Software [33]|
+|3.|Servo motors.|	Actuators required for designing the robotic system||
+|4.| DC motors|It works on the principle that current carrying conductors experience motion inside a magnetic field|	https://www.electricaleasy.com/2014/01/basic-working-of-dc-motor.html [35]|
+|5.| Sharp IR range sensors, | For Environment sensing ||
+|6.|Black line sensors|||
+|7.|Arduino Motor Shield|https://www.amazon.in/Simple-Labs-SLAEX039-Shield-Arduino/dp/B00K2Z3GAE/ref=sr_1_3?ie=UTF8&qid=1535568146&sr=8-3&keywords=arduino+motor+shield||
+|8.|7805 voltage regulator|||
+|9.|SensorHolder |||
+|10.|TopBracket|||
+|11.|Jumper wires|	Conductive property|	http://blog.sparkfuneducation.com/what-is-jumper-wire|
+|12.|Wires	|Conductive property	|http://www.kei-ind.com/products-solution/|
+|13.|Bread board|	Free circuit platform|	https://learn.sparkfun.com/tutorials/how-to-use-a-breadboard|
+|14.|Wheels|	Mobility|	https://www.4wheelparts.com/truck-rims-for-suv-trucks.aspx|
+|15.|LED lights|	Electric energy to light|	https://en.wikipedia.org/wiki/Light-emitting_diode|
+|16.|Stepper motor	|It works on the principle of electromagnetism and moves in steps rather than moving continuously|	http://www.wikiforu.com/2011/11/stepper-motor-construction-working-and.html [32]|
 
 
-_### Arduino UNO :
+ ### Arduino UNO :
 
 Arduino is an open-source electronics platform based on easy-to-use hardware and software. Arduino boards are able to read inputs. Arduino Uno is a microcontroller board based on the ATmega328P (datasheet). It has 14 digital input/output pins (of which 6 can be used as PWM outputs), 6 analog inputs, a 16 MHz quartz crystal, a USB connection, a power jack, an ICSP header and a reset button. It contains everything needed to support the microcontroller; simply connect it to a computer with a USB cable or power it with a AC-to-DC adapter or battery to get started.. You can tinker with your UNO without worring too much about doing something wrong, worst case scenario you can replace the chip for a few dollars and start over again. "Uno" means one in Italian and was chosen to mark the release of Arduino Software (IDE) 1.0. The Uno board and version 1.0 of Arduino Software (IDE) were the reference versions of Arduino, now evolved to newer releases. The Uno board is the first in a series of USB Arduino boards, and the reference model for the Arduino platform; for an extensive list of current, past or outdated boards see the Arduino index of boards. You can find here your board warranty informations. Getting Started You can find in the Getting Started section all the information you need to configure your board, use the Arduino Software (IDE), and start tinker with coding and electronics [16]
 
 https://store-cdn.arduino.cc/usa/catalog/product/cache/1/image/75x/f8876a31b63532bbba4e781c30024a0a/a/0/a000066_back_1_1.jpg
 		
 
-•### DC Motors:
+### •DC Motors:
 
 A DC motor is any of a class of rotary electrical machines that converts direct current electrical energy into mechanical energy.A DC motor is any of a class of rotary electrical machines that converts direct current electrical energy into mechanical energy. The most common types rely on the forces produced by magnetic fields. Nearly all types of DC motors have some internal mechanism, either electromechanical or electronic, to periodically change the direction of current flow in part of the motor. 
 Required for primary motion of the robot along the arena.
@@ -151,7 +149,8 @@ https://camo.githubusercontent.com/1f46fa863b54d33e6eb721cd9b8cb5c7b1c0f8be/6874
 It is a two-lead semiconductor light source. light-emitting diode (LED) is a two-lead semiconductor light source. It is a p–n junction diode that emits light when activated. When a suitable current is applied to the leads, electrons are able to recombine with electron holes within the device, releasing energy in the form of photons. This effect is called electroluminescence, and the color of the light (corresponding to the energy of the photon) is determined by the energy band gap of the semiconductor. LEDs are typically small (less than 1 mm2) and integrated optical components may be used to shape the radiation pattern.
 https://camo.githubusercontent.com/4fd95c91bc42c60d527157071135738f6b4113ef/68747470733a2f2f6163746976656461726b2e66696c65732e776f726470726573732e636f6d2f323031322f31302f6c65642d6c69676874732d342e6a70673f773d363430
 
-## cost
+
+## Estimated cost of the project
 |components|cost|
 |---|---|
 |Arduino UNO|	450.00|
@@ -160,5 +159,5 @@ https://camo.githubusercontent.com/4fd95c91bc42c60d527157071135738f6b4113ef/6874
 |Servo motor|	300|
 |Jumper wires	|30|
 |Breadboard	|78|
-|Wheels	|295|
+|Wheels	       |295|
 |LED lights	|30|
