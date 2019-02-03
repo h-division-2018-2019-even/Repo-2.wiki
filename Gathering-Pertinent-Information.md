@@ -28,16 +28,6 @@ In addition, the Citan, with 12 m and 15 m working width, feature, as standard, 
             ![](http://www.compasstractors.co.uk/wp-content/uploads/2018/01/avant.jpg)
 
 
-4.)**Lettuce Bot:-**“Lettuce Bot” rolls through crops, terminates weeds it visually identifies.
-
-![](http://img.scoop.it/yar646lkm6LkMEnj9RTSSzl72eJkfbmt4t8yenImKBXEejxNn4ZJNZ2ss5Ku7Cxt)
-
-
-https://www.cadac.com/en/cases/mechanisatie-haarlemmermeer/#
-
-
-
-
 
 
 ## _**_DIY PROJECTS_**_
@@ -59,6 +49,8 @@ https://www.cadac.com/en/cases/mechanisatie-haarlemmermeer/#
 *  [Four-row Pinpoint Seeder](https://www.youtube.com/watch?v=RdSCRx5G4Qs)
 *  [Corn Seed Planter Machine ](https://www.cornmachine.com/corn_seed_planter.html)
 
+## Table. 1 : Probable Components and Sub Components
+
 |Sl.No|Components or parts used | Mechanism /Working principle identified|Links|
 |-|---|---|---|
 |1.|Arduino UNO	|A micro-controller based on the ATmega328.|https://store.arduino.cc/usa/arduino-uno-rev3|	sa=L&ai=DChcSEwiZjMzLsZ3gAhVMDCsKHVWwDEsYABADGgJzZg&ohost=www.google.co.in&cid=CAESEeD2cBGs0rgGsOX3P9gQtOGR&sig=AOD64_2hLtjZ0FiAN_rDtHwbSu6J40HufQ&ctype=5&q=&ved=0ahUKEwiLo8TLsZ3gAhUOT30KHZxiA-EQ9aACCNcB&adurl=|
@@ -69,8 +61,8 @@ https://www.cadac.com/en/cases/mechanisatie-haarlemmermeer/#
 |6.|Black line sensors|||
 |7.|Arduino Motor Shield|https://www.amazon.in/Simple-Labs-SLAEX039-Shield-Arduino/dp/B00K2Z3GAE/ref=sr_1_3?ie=UTF8&qid=1535568146&sr=8-3&keywords=arduino+motor+shield||
 |8.|7805 voltage regulator|||
-|9.|SensorHolder |||
-|10.|TopBracket|||
+|9.|Sensor Holder |||
+|10.|Top Bracket|||
 |11.|Jumper wires|	Conductive property|	http://blog.sparkfuneducation.com/what-is-jumper-wire|
 |12.|Wires	|Conductive property	|http://www.kei-ind.com/products-solution/|
 |13.|Bread board|	Free circuit platform|	https://learn.sparkfun.com/tutorials/how-to-use-a-breadboard|
@@ -83,7 +75,7 @@ https://www.cadac.com/en/cases/mechanisatie-haarlemmermeer/#
 
 Arduino is an open-source electronics platform based on easy-to-use hardware and software. Arduino boards are able to read inputs. Arduino Uno is a microcontroller board based on the ATmega328P (datasheet). It has 14 digital input/output pins (of which 6 can be used as PWM outputs), 6 analog inputs, a 16 MHz quartz crystal, a USB connection, a power jack, an ICSP header and a reset button. It contains everything needed to support the microcontroller; simply connect it to a computer with a USB cable or power it with a AC-to-DC adapter or battery to get started.. You can tinker with your UNO without worring too much about doing something wrong, worst case scenario you can replace the chip for a few dollars and start over again. "Uno" means one in Italian and was chosen to mark the release of Arduino Software (IDE) 1.0. The Uno board and version 1.0 of Arduino Software (IDE) were the reference versions of Arduino, now evolved to newer releases. The Uno board is the first in a series of USB Arduino boards, and the reference model for the Arduino platform; for an extensive list of current, past or outdated boards see the Arduino index of boards. You can find here your board warranty informations. Getting Started You can find in the Getting Started section all the information you need to configure your board, use the Arduino Software (IDE), and start tinker with coding and electronics [16]
 
-![](https://store-cdn.arduino.cc/usa/catalog/product/cache/1/image/75x/f8876a31b63532bbba4e781c30024a0a/a/0/a000066_back_1_1.jpg)
+![](http://cdn.shopify.com/s/files/1/0925/9692/products/Screen_Shot_2018-03-20_at_3.58.21_PM_1200x1200.png?v=1544898674)
 		
 
 ### DC Motors:
@@ -93,8 +85,8 @@ Required for primary motion of the robot along the arena.
 
 ![DC Motors](https://images-na.ssl-images-amazon.com/images/I/415or1u8k0L.jpg)
 
-###External Actuators:
-### Servo Motors:_
+### External Actuators:
+### Servo Motors:
 The most common and economical type of servo motor in the hobbyist world is the RC Servo. Most RC servos provide position control over an approximately 180 degree range. They do not provide speed control or continuous rotation. Inside, an RC servo typically consists of a brushed DC motor with a gear train and a built-in H-Bridge motor driver. A potentiometer attached to the shaft provides position feedback to the control circuit. Advantages:
 Low cost - (RC Servos) Smaller sized servos can be purchased for just a few dollars.
 
@@ -135,12 +127,12 @@ any damage to the arena.
 
 ![IR proximity Sensors](https://aws.robu.in/wp-content/uploads/magictoolbox_cache/cf3e6ec01aac7cb79461bcfe9d0d075e/7/7/7748/thumb450x450/4222930034/robu-2-1.jpg)
 
-### _Arduino Motor Shield R3:_
+### Arduino Motor Shield R3 :
 The official Arduino motor driver. The system uses a L298P IC and has a 2A current limit per channel which makes the total capacity of 4A. Operating voltage for the shield is between 5 to 12 V.[66]
 
 ![Arduino Motor shield R3](https://www.rhydolabz.com/images/medium/2124_MED.jpg)
 
-### _ Jumper Wires
+### Jumper Wires
 Jumper wires are simply wires that have connector pins at each end, allowing them to be used to connect two points to each other without soldering.A jump wire (also known as jumper, jumper wire, jumper cable, DuPont wire, or DuPont cable – named for one manufacturer of them) is an electrical wire, or group of them in a cable, with a connector or pin at each end (or sometimes without them – simply "tinned"), which is normally used to interconnect the components of a breadboard or other prototype or test circuit, internally or with other equipment or components, without soldering.
 
 ![Jumper Wires](https://images-na.ssl-images-amazon.com/images/I/71PUQizDRzL._SX522_.jpg)
@@ -168,6 +160,7 @@ It is a two-lead semiconductor light source. light-emitting diode (LED) is a two
 |Arduino UNO|	450.00|
 |Arduino motor shield r3|450|
 |Stepper motor	|947|
+| IR sensor | 60|
 |Servo motor|	300|
 |Jumper wires	|30|
 |Breadboard	|78|
