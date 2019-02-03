@@ -55,20 +55,23 @@ In addition, the Citan, with 12 m and 15 m working width, feature, as standard, 
 |-|---|---|---|
 |1.|Arduino UNO	|A micro-controller based on the ATmega328.|https://store.arduino.cc/usa/arduino-uno-rev3|	sa=L&ai=DChcSEwiZjMzLsZ3gAhVMDCsKHVWwDEsYABADGgJzZg&ohost=www.google.co.in&cid=CAESEeD2cBGs0rgGsOX3P9gQtOGR&sig=AOD64_2hLtjZ0FiAN_rDtHwbSu6J40HufQ&ctype=5&q=&ved=0ahUKEwiLo8TLsZ3gAhUOT30KHZxiA-EQ9aACCNcB&adurl=|
 |2.|Arduino IDE	|Used to program the Arduino chip|	https://www.arduino.cc/en/Main/Software [33]|
-|3.|Servo motors.|	Actuators required for designing the robotic system||
+|3.|Servo motors|	Actuators required for designing the robotic system||
 |4.| DC motors|It works on the principle that current carrying conductors experience motion inside a magnetic field|	https://www.electricaleasy.com/2014/01/basic-working-of-dc-motor.html [35]|
-|5.| Sharp IR range sensors, | For Environment sensing ||
-|6.|Black line sensors|||
+|5.| Sharp IR range sensors, | For Environment sensing |https://www.googleadservices.com/pagead/aclk?sa=L&ai=DChcSEwifsomOtZ_gAhWEj48KHZ1PC-sYABAIGgJzYg&ohost=www.google.com&cid=CAESEeD2bf28s6bBvgL1unEmVZiH&sig=AOD64_2WTHia_EsBvqnD0SfyQHfm6HcyLA&ctype=5&q=&ved=0ahUKEwiCzYGOtZ_gAhWIpI8KHaLMDooQ9aACCEM&adurl=|
+|6.|Black line sensors|| https://dir.indiamart.com/impcat/line-following-sensor.html|
 |7.|Arduino Motor Shield|https://www.amazon.in/Simple-Labs-SLAEX039-Shield-Arduino/dp/B00K2Z3GAE/ref=sr_1_3?ie=UTF8&qid=1535568146&sr=8-3&keywords=arduino+motor+shield||
-|8.|7805 voltage regulator|||
-|9.|Sensor Holder |||
-|10.|Top Bracket|||
-|11.|Jumper wires|	Conductive property|	http://blog.sparkfuneducation.com/what-is-jumper-wire|
-|12.|Wires	|Conductive property	|http://www.kei-ind.com/products-solution/|
-|13.|Bread board|	Free circuit platform|	https://learn.sparkfun.com/tutorials/how-to-use-a-breadboard|
-|14.|Wheels|	Mobility|	https://www.4wheelparts.com/truck-rims-for-suv-trucks.aspx|
-|15.|LED lights|	Electric energy to light|	https://en.wikipedia.org/wiki/Light-emitting_diode|
-|16.|Stepper motor	|It works on the principle of electromagnetism and moves in steps rather than moving continuously|	http://www.wikiforu.com/2011/11/stepper-motor-construction-working-and.html [32]|
+|8.|7805 voltage regulator||https://www.amazon.in/Electrobot-L7805Cv-Lm7805-Voltage-Regulator/dp/B071YMKC76?tag=googinhydr18418-21|
+|9.|Jumper wires|	Conductive property|	http://blog.sparkfuneducation.com/what-is-jumper-wire|
+|10.|Wires	|Conductive property	|http://www.kei-ind.com/products-solution/|
+|11.|Bread board|	Free circuit platform|	https://learn.sparkfun.com/tutorials/how-to-use-a-breadboard|
+|12.|Wheels|	Mobility|	https://www.4wheelparts.com/truck-rims-for-suv-trucks.aspx|
+|13.|LED lights|	Electric energy to light|	https://en.wikipedia.org/wiki/Light-emitting_diode|
+|14.|Stepper motor	|It works on the principle of electromagnetism and moves in steps rather than moving continuously|	http://www.wikiforu.com/2011/11/stepper-motor-construction-working-and.html [32]|
+|15. |4WD Robot Chassis |Basic frame work for the bot | https://www.robotshop.com/en/4-wheeled-development-platforms.html |
+|16.|Springs |Absorbs the vibration and release the tension | https://www.amazon.in/s/?ie=UTF8&keywords=springs&tag=googinhydr1-21&index=aps&hvadid=183144724479&hvpos=1t1&hvnetw=g&hvrand=13963745993368084617&hvpone=&hvptwo=&hvqmt=e&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=1007768&hvtargid=kwd-12594141&ref=pd_sl_91wusi1mo4_e|
+|17.|Rubber grips|	Provides enough grip|	https://www.amazon.in/s/?ie=UTF8&keywords=rubber+grip&tag=googinhydr1-21&index=aps&hvadid=201591911750&hvpos=1t1&hvnetw=g&hvrand=15220782813381863080&hvpone=&hvptwo=&hvqmt=e&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=1007768&hvtargid=kwd-325687445&ref=pd_sl_59oskmvhlq_e|
+|18.|Bluetooth Module HC-06 |	Provides wire-less control	|https://www.sgbotic.com/index.php?dispatch=products.view&product_id=2471|
+|19.|WiFi Module |Captures surrounding wifi signal |https://www.amazon.in/Lolin-NodeMCU-ESP8266-CP2102-Wireless/dp/B010O1G1ES/ref=sr_1_1?s=industrial&ie=UTF8&qid=1535568664&sr=1-1&keywords=wifi+module+for+arduino|
 
 
  ### Arduino UNO :
