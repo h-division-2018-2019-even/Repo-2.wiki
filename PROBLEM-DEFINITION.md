@@ -16,9 +16,9 @@ User : Customers(Farmers)
 |3. How many seeds should it leave at once?|One|
 |4. Should it be wireless?| Yes | Identify client's objective |
 |5. What is the depth for sowing the seeds?|Based on type of seed|
-|6. What should be the size of bot?|It should be portale|
+|6. What should be the size of bot?|It should be portable|
 |  |
-|7. How much should it cost ?|Within Rs.4000/-
+|7. How much should it cost ?|Within Rs.4000/-|
 |8. What should be the minimum amount of water it should hold?|Two liters|
 |9. What should be the maximum range of the wireless controller? |Five sq feet|Identify constraints |
 |10. How long it should work? |Three hours continuously| 	
