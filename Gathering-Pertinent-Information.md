@@ -20,9 +20,6 @@ However, these often use a scatter method that can be inaccurate and wasteful wh
     
        Fig.2 The Driverless Tractor[2]
    
- https://www.wideopencountry.com/driverless-machine-tractor-future/
-  
-
 3.)**Cataya conventional seed driller:-**
  The Cataya conventional gravity, harrow-mounted seed drill offers professional farms the ideal machine for mulch sowing or working after the plough. The Cataya is available as either the Special or Super in a working width of 3 m. The Cataya Special has a seed hopper capacity of 650 l and can, thanks to a hopper extension, be increased to 850
 Due to its easy pulling and its working widths of 8 m to 15 m, the Citan trailed seed drill easily gets over the acres. With its 4,600 l and 8,800 l hopper capacities, the Citan provides farmers with enormous efficiency, ideal for use on large farms with short sowing time windows.
@@ -153,22 +150,23 @@ any damage to the arena.
       Fig.10 IR Proximitry Sensors[10] 
 
 ### Arduino Motor Shield R3 :
-The official Arduino motor driver. The system uses a L298P IC and has a 2A current limit per channel which makes the total capacity of 4A. Operating voltage for the shield is between 5 to 12 V.[66]
+The Arduino Motor Shield is based on the L298 (datasheet), which is a dual full-bridge driver designed to drive inductive loads such as relays, solenoids, DC and stepping motors. It lets you drive two DC motors with your Arduino board, controlling the speed and direction of each one independently. You can also measure the motor current absorption of each motor, among other features. The shield is TinkerKit compatible, which means you can quickly create projects by plugging TinkerKit modules to the board.
 
 ![](https://www.rhydolabz.com/images/medium/2124_MED.jpg)
 
        Fig.11 Arduino Motor Shield
 
 ### Jumper Wires
-Jumper wires are simply wires that have connector pins at each end, allowing them to be used to connect two points to each other without soldering.A jump wire (also known as jumper, jumper wire, jumper cable, DuPont wire, or DuPont cable – named for one manufacturer of them) is an electrical wire, or group of them in a cable, with a connector or pin at each end (or sometimes without them – simply "tinned"), which is normally used to interconnect the components of a breadboard or other prototype or test circuit, internally or with other equipment or components, without soldering.
+
+Jumper wires are simply wires that have connector pins at each end, allowing them to be used to connect two points to each other without soldering. Jumper wires are typically used with breadboards and other prototyping tools in order to make it easy to change a circuit as needed. Fairly simple. In fact, it doesn’t get much more basic than jumper wires.
 
 ![](https://images-na.ssl-images-amazon.com/images/I/71PUQizDRzL._SX522_.jpg)
 
        Fig .12 Jumper Wires[12]
 
 ## **Bread board:**
-It is a construction base for prototyping of electronics. This makes it easy to use for creating temporary prototypes and experimenting with circuit design.A breadboard is a construction base for prototyping of electronics. Originally it was literally a bread board, a polished piece of wood used for slicing bread. In the 1970s the solderless breadboard (a.k.a. plugboard, a terminal array board) became available and nowadays the term "breadboard" is commonly used to refer to these.
-      
+A breadboard is a construction base for prototypingof electronics. Originally it was literally a bread board, a polished piece of wood used for slicing bread. In the 1970s the solderless bread-board (AKA plug board, a terminal array board) became available and nowadays the term "breadboard" is commonly used to refer to these. "Breadboard" is also a synonym for "prototype". Because the solderless breadboard does not require soldering, it is reusable. This makes it easy touse for creating temporary prototypes and experimenting with circuit design. For this reason, solderless breadboards are also extremely popular with students and in technological education. 
+
 ![](https://images-na.ssl-images-amazon.com/images/I/71QDkDW3lsL._SL1250_.jpg)
 
       Fig.13 Breadboard[13]
@@ -199,3 +197,26 @@ It is a two-lead semiconductor light source. light-emitting diode (LED) is a two
 |Breadboard	|78|
 |Wheels	       |295|
 |LED lights	|30|
+
+### Bibliography:
+1. the Seed Spreader| https://www.instructables.com/id/Seed-Spreading-Robot/
+
+2. Driverless Tractor|https://www.wideopencountry.com/driverless-machine-tractor-future/
+
+3. Arduino Uno|https://learn.sparkfun.com/tutorials/what-is-an-arduino/all
+
+4. DC Motors|https://en.wikipedia.org/wiki/DC_motor
+
+5. Servo Motor|https://learn.adafruit.com/adafruit-motor-selection-guide/rc-servos
+
+6. Line Sensors|Sharp IR range sensors|IR proximity Sensors|http://vaibhavtp.blogspot.com/p/e-yantra_1.html
+
+7. Aurdino Motor Shield R3|https://www.arduino.cc/en/Main/ArduinoMotorShieldR3?setlang=it
+
+8. Jumper Wires|http://blog.sparkfuneducation.com/what-is-jumper-wire
+
+9. Breadboard|https://www.coursehero.com/file/p5msmdt/2-Breadboard-A-breadboard-is-a-construction-base-for-prototyping-of-electronics/
+
+10. Wheels|https://en.wikipedia.org/wiki/Wheel
+
+11. LED Lights|https://www.toppr.com/bytes/principles-of-led/
