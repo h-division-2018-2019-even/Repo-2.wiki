@@ -85,7 +85,7 @@ Arduino is an open-source electronics platform based on easy-to-use hardware and
 ![](https://store-cdn.arduino.cc/usa/catalog/product/cache/1/image/75x/f8876a31b63532bbba4e781c30024a0a/a/0/a000066_back_1_1.jpg)
 		
 
-### •DC Motors:
+### DC Motors:
 
 A DC motor is any of a class of rotary electrical machines that converts direct current electrical energy into mechanical energy.A DC motor is any of a class of rotary electrical machines that converts direct current electrical energy into mechanical energy. The most common types rely on the forces produced by magnetic fields. Nearly all types of DC motors have some internal mechanism, either electromechanical or electronic, to periodically change the direction of current flow in part of the motor. 
 Required for primary motion of the robot along the arena.
@@ -93,7 +93,7 @@ Required for primary motion of the robot along the arena.
 ![DC Motors](https://images-na.ssl-images-amazon.com/images/I/415or1u8k0L.jpg)
 
 ###External Actuators:
-### •Servo Motors:_
+### Servo Motors:_
 The most common and economical type of servo motor in the hobbyist world is the RC Servo. Most RC servos provide position control over an approximately 180 degree range. They do not provide speed control or continuous rotation. Inside, an RC servo typically consists of a brushed DC motor with a gear train and a built-in H-Bridge motor driver. A potentiometer attached to the shaft provides position feedback to the control circuit. Advantages:
 Low cost - (RC Servos) Smaller sized servos can be purchased for just a few dollars.
 
@@ -109,7 +109,7 @@ by a specific angle for dropping a single seed at a time
 Explain the functioning of environment sensing technique used by FIREBIRD V
 robot in your theme.
 
-•###  Line sensors:
+###  Line sensors:
  Help the robot move across the arena along the line.
 The three line sensors give different reading on black and white surface as
 white reflects all of the light incident on it while black absorbs the light
@@ -117,7 +117,7 @@ incident .a program can be written depending on this values of the sensors
 such   that  the   robot  moves  along  the  line  and  self  orients  itself  when   it
 deviates from the line.
 
-### • Sharp IR range sensors:
+###  Sharp IR range sensors:
  Depending on the values of the IR range sensors
 the operation of the different actuators can be controlled. IR range
 sensors give the distance of a surface depending on the angle of
@@ -125,31 +125,40 @@ reception of the light and thus are more accurate than ordinary range
 sensors which give distance depending on the intensity of the received
 light.
 
-### • IR proximity Sensors:
+![Sharp IR Range Sensors](https://rukminim1.flixcart.com/image/832/832/learning-toy/z/j/5/ir-proximity-sensor-for-line-follower-adraxx-original-imaer7pygmqrcnka.jpeg?q=70)
+
+###  IR proximity Sensors:
  The proximity sensors provided with the robot are
 used to maintain a safe distance from the thermocol sheet to prevent
 any damage to the arena.
 
-### •_Arduino Motor Shield R3:_
-The official Arduino motor driver. The system uses a L298P IC and has a 2A current limit per channel which makes the total capacity of 4A. Operating voltage for the shield is between 5 to 12 V.[66]
-https://camo.githubusercontent.com/6fd6d160c6f447a08dc1221a1f99ebdff1a29bfc/68747470733a2f2f6279676761726f626f742e73652f77702d636f6e74656e742f75706c6f6164732f323031352f30352f736869656c642d6d6f746f722d72332d312d312e6a7067
+![IR proximity Sensors](https://aws.robu.in/wp-content/uploads/magictoolbox_cache/cf3e6ec01aac7cb79461bcfe9d0d075e/7/7/7748/thumb450x450/4222930034/robu-2-1.jpg)
 
+### _Arduino Motor Shield R3:_
+The official Arduino motor driver. The system uses a L298P IC and has a 2A current limit per channel which makes the total capacity of 4A. Operating voltage for the shield is between 5 to 12 V.[66]
+
+![Arduino Motor shield R3](https://www.rhydolabz.com/images/medium/2124_MED.jpg)
 
 ### _ Jumper Wires
 Jumper wires are simply wires that have connector pins at each end, allowing them to be used to connect two points to each other without soldering.A jump wire (also known as jumper, jumper wire, jumper cable, DuPont wire, or DuPont cable – named for one manufacturer of them) is an electrical wire, or group of them in a cable, with a connector or pin at each end (or sometimes without them – simply "tinned"), which is normally used to interconnect the components of a breadboard or other prototype or test circuit, internally or with other equipment or components, without soldering.
-https://camo.githubusercontent.com/24493acf62e6299849d46f38fa8565db97c53c53/68747470733a2f2f7777772e6578706c6f72696e6761726475696e6f2e636f6d2f77702d636f6e74656e742f75706c6f6164732f323031332f30352f34353034302d6473636e303632342d343030783330302e6a7067
 
-### _Bread board :_
+![Jumper Wires](https://images-na.ssl-images-amazon.com/images/I/71PUQizDRzL._SX522_.jpg)
+
+
+## **Bread board:**
 It is a construction base for prototyping of electronics. This makes it easy to use for creating temporary prototypes and experimenting with circuit design.A breadboard is a construction base for prototyping of electronics. Originally it was literally a bread board, a polished piece of wood used for slicing bread. In the 1970s the solderless breadboard (a.k.a. plugboard, a terminal array board) became available and nowadays the term "breadboard" is commonly used to refer to these.
-https://camo.githubusercontent.com/8699a05ccfc507e40f4034302ebe8db9a257d67b/68747470733a2f2f63646e2d73686f702e61646166727569742e636f6d2f393730783732382f36342d30302e6a7067
+      
+![Breadboard](https://images-na.ssl-images-amazon.com/images/I/71QDkDW3lsL._SL1250_.jpg)
 
-_### Wheels:_
+### **Wheels:**
 A wheel is a circular block of a hard and durable material at whose center has been bored a circular hole through which is placed an axle bearing about which the wheel rotates when a moment is applied by torque to the wheel about its axis. A wheel can offer advantages in traversing irregular surfaces if the wheel radius is sufficiently large compared to the irregularities.[79]
-https://camo.githubusercontent.com/1f46fa863b54d33e6eb721cd9b8cb5c7b1c0f8be/68747470733a2f2f7777772e70726f636f6d707573612e636f6d2f696d616765732f70726f64756374732f587465727261696e2d6e61762e6a7067
+
+![Wheels](https://robokits.co.in/bmz_cache/d/dc3be0ef8c0c81b9d8ff7e1e61331223.image.350x262.jpg)
 
 ### LED Lights:
 It is a two-lead semiconductor light source. light-emitting diode (LED) is a two-lead semiconductor light source. It is a p–n junction diode that emits light when activated. When a suitable current is applied to the leads, electrons are able to recombine with electron holes within the device, releasing energy in the form of photons. This effect is called electroluminescence, and the color of the light (corresponding to the energy of the photon) is determined by the energy band gap of the semiconductor. LEDs are typically small (less than 1 mm2) and integrated optical components may be used to shape the radiation pattern.
-https://camo.githubusercontent.com/4fd95c91bc42c60d527157071135738f6b4113ef/68747470733a2f2f6163746976656461726b2e66696c65732e776f726470726573732e636f6d2f323031322f31302f6c65642d6c69676874732d342e6a70673f773d363430
+
+![LED Lights](https://images-na.ssl-images-amazon.com/images/I/316lfqtujYL.jpg)
 
 
 ## Estimated cost of the project
