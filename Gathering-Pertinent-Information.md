@@ -25,8 +25,10 @@ Due to its easy pulling and its working widths of 8 m to 15 m, the Citan trailed
 In addition, the Citan, with 12 m and 15 m working width, feature, as standard, a 3-section pressurised tank that enables the placement of fertiliser into the seed furrow as well.
 
 ![](http://www.compasstractors.co.uk/wp-content/uploads/2018/01/AD-pack-top-seed.jpg)
-            ![](http://www.compasstractors.co.uk/wp-content/uploads/2018/01/avant.jpg)
+            ![](http://www.compasstractors.co.uk/wp-content/uploads/2018/01/avant.jpg)\
 
+#### 4.) Solar Operated Automatic Seed Sowing Machine:-
+The real power required for machine equipment depends on the resistance to the movement of it. Even now, in our country 98% of the contemporary machines use the power by burning of fossil fuels to run IC engines or external combustion engines. This evident has led to widespread air, water and noise pollution and most importantly has led to a realistic energy crisis in the near future. Now the Solar Operated Automatic Seed Sowing Machine is to develop the machine to minimize the working cost and also to reduce the time for digging and seed sowing operation by utilizing solar energy to run the robotic machine.
 
 
 
