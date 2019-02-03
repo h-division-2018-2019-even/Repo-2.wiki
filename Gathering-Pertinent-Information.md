@@ -9,12 +9,16 @@ As you all know that agriculture is the backbone of India and it plays important
 This seed spreading robot will spread seeds according to the code given by user basically,the way that it is working is that it engages the seed spreader, travels towards the far fence and counts the number of motor rotations it takes to get there.Once it is within a few inches of the wall it detects the wall or fence and turns automatically and proceeds futher.
 Thus it reduces manual work a lot.
 
-![Fig.1 Seed spreader robot](http://www.roboticgizmos.com/wp-content/uploads/2016/05/09/Seed-Spreading-Robot.jpg)
+![](http://www.roboticgizmos.com/wp-content/uploads/2016/05/09/Seed-Spreading-Robot.jpg)
+
+          Fig.1 The Seed Spreading Robot[1]
 
 2.) _**Driverless tractor:-**_The driverless tractor is very helps a lot to the farmer as sowing seeds is laborious manual process. Modern agriculture improved on that with seeding machines, which can cover more ground much faster than human.
 However, these often use a scatter method that can be inaccurate and wasteful when seeds fall outside the optimal location. Effective seeding requires control over two variables :planting seeds at a correct depth, and spacing plants at appropriate distance apart to allow the optimal growth.These two requirements are fulfilled by this driverless tractor eaisly.
 
 ![](https://fm.cnbc.com/applications/cnbc.com/resources/img/editorial/2016/09/14/103940100-case_driverless_tractor.530x298.jpg?v=1473868020)
+    
+       Fig.2 The Driverless Tractor[2]
    
  https://www.wideopencountry.com/driverless-machine-tractor-future/
   
@@ -25,12 +29,19 @@ Due to its easy pulling and its working widths of 8 m to 15 m, the Citan trailed
 In addition, the Citan, with 12 m and 15 m working width, feature, as standard, a 3-section pressurised tank that enables the placement of fertiliser into the seed furrow as well.
 
 ![](http://www.compasstractors.co.uk/wp-content/uploads/2018/01/AD-pack-top-seed.jpg)
-            ![](http://www.compasstractors.co.uk/wp-content/uploads/2018/01/avant.jpg)\
+
+                Fig.3 Cataya Conventional Seed Driller[3]
+
+ ![](http://www.compasstractors.co.uk/wp-content/uploads/2018/01/avant.jpg)
+        
+          Fig.4  Cataya Conventional Seed Driller[4] 
 
 #### 4.) Solar Operated Automatic Seed Sowing Machine:-
 The real power required for machine equipment depends on the resistance to the movement of it. Even now, in our country 98% of the contemporary machines use the power by burning of fossil fuels to run IC engines or external combustion engines. This evident has led to widespread air, water and noise pollution and most importantly has led to a realistic energy crisis in the near future. Now the Solar Operated Automatic Seed Sowing Machine is to develop the machine to minimize the working cost and also to reduce the time for digging and seed sowing operation by utilizing solar energy to run the robotic machine.
 
+![](https://i.ytimg.com/vi/uS_OWQKnTPI/maxresdefault.jpg)
 
+        Fig.5 Solar Operator Automatic Seed Sowing Driller[5]
 
 ## _**_DIY PROJECTS_**_
 
@@ -82,13 +93,16 @@ Arduino is an open-source electronics platform based on easy-to-use hardware and
 
 ![](http://cdn.shopify.com/s/files/1/0925/9692/products/Screen_Shot_2018-03-20_at_3.58.21_PM_1200x1200.png?v=1544898674)
 		
+        Fig.6 Arduino UNO[6]
 
 ### DC Motors:
 
 A DC motor is any of a class of rotary electrical machines that converts direct current electrical energy into mechanical energy.A DC motor is any of a class of rotary electrical machines that converts direct current electrical energy into mechanical energy. The most common types rely on the forces produced by magnetic fields. Nearly all types of DC motors have some internal mechanism, either electromechanical or electronic, to periodically change the direction of current flow in part of the motor. 
 Required for primary motion of the robot along the arena.
 
-![DC Motors](https://images-na.ssl-images-amazon.com/images/I/415or1u8k0L.jpg)
+!(https://images-na.ssl-images-amazon.com/images/I/415or1u8k0L.jpg)
+
+      Fig.7 DC Motors[7]
 
 ### External Actuators:
 ### Servo Motors:
@@ -101,7 +115,9 @@ Simple to control - using logic level pulses from a microcontroller or a dedicat
  required in the mechanism for rotation
 by a specific angle for dropping a single seed at a time
 
-![Servo Motors](https://www.rhydolabz.com/bmz_cache/e/e1439cfc15e4e7e3c4603767e207c13b.image.317x317.jpg)
+!(https://www.rhydolabz.com/bmz_cache/e/e1439cfc15e4e7e3c4603767e207c13b.image.317x317.jpg)
+
+     Fig.8 Servo Motors[8] 
 
 ### Environment sensing
 Explain the functioning of environment sensing technique used by FIREBIRD V
@@ -125,6 +141,8 @@ light.
 
 ![Sharp IR Range Sensors](https://rukminim1.flixcart.com/image/832/832/learning-toy/z/j/5/ir-proximity-sensor-for-line-follower-adraxx-original-imaer7pygmqrcnka.jpeg?q=70)
 
+     Fig.9 Sharp IR Range Sensors[9]
+
 ###  IR proximity Sensors:
  The proximity sensors provided with the robot are
 used to maintain a safe distance from the thermocol sheet to prevent
@@ -132,32 +150,42 @@ any damage to the arena.
 
 ![IR proximity Sensors](https://aws.robu.in/wp-content/uploads/magictoolbox_cache/cf3e6ec01aac7cb79461bcfe9d0d075e/7/7/7748/thumb450x450/4222930034/robu-2-1.jpg)
 
+      Fig.10 IR Proximitry Sensors[10] 
+
 ### Arduino Motor Shield R3 :
 The official Arduino motor driver. The system uses a L298P IC and has a 2A current limit per channel which makes the total capacity of 4A. Operating voltage for the shield is between 5 to 12 V.[66]
 
 ![Arduino Motor shield R3](https://www.rhydolabz.com/images/medium/2124_MED.jpg)
+
+       Fig.11 Arduino Motor Shield
 
 ### Jumper Wires
 Jumper wires are simply wires that have connector pins at each end, allowing them to be used to connect two points to each other without soldering.A jump wire (also known as jumper, jumper wire, jumper cable, DuPont wire, or DuPont cable – named for one manufacturer of them) is an electrical wire, or group of them in a cable, with a connector or pin at each end (or sometimes without them – simply "tinned"), which is normally used to interconnect the components of a breadboard or other prototype or test circuit, internally or with other equipment or components, without soldering.
 
 ![Jumper Wires](https://images-na.ssl-images-amazon.com/images/I/71PUQizDRzL._SX522_.jpg)
 
+       Fig .12 Jumper Wires[12]
 
 ## **Bread board:**
 It is a construction base for prototyping of electronics. This makes it easy to use for creating temporary prototypes and experimenting with circuit design.A breadboard is a construction base for prototyping of electronics. Originally it was literally a bread board, a polished piece of wood used for slicing bread. In the 1970s the solderless breadboard (a.k.a. plugboard, a terminal array board) became available and nowadays the term "breadboard" is commonly used to refer to these.
       
 ![Breadboard](https://images-na.ssl-images-amazon.com/images/I/71QDkDW3lsL._SL1250_.jpg)
 
+      Fig.13 Breadboard[13]
+
 ### **Wheels:**
 A wheel is a circular block of a hard and durable material at whose center has been bored a circular hole through which is placed an axle bearing about which the wheel rotates when a moment is applied by torque to the wheel about its axis. A wheel can offer advantages in traversing irregular surfaces if the wheel radius is sufficiently large compared to the irregularities.[79]
 
 ![Wheels](https://robokits.co.in/bmz_cache/d/dc3be0ef8c0c81b9d8ff7e1e61331223.image.350x262.jpg)
+
+      Fig.14 Wheels[14]
 
 ### LED Lights:
 It is a two-lead semiconductor light source. light-emitting diode (LED) is a two-lead semiconductor light source. It is a p–n junction diode that emits light when activated. When a suitable current is applied to the leads, electrons are able to recombine with electron holes within the device, releasing energy in the form of photons. This effect is called electroluminescence, and the color of the light (corresponding to the energy of the photon) is determined by the energy band gap of the semiconductor. LEDs are typically small (less than 1 mm2) and integrated optical components may be used to shape the radiation pattern.
 
 ![LED Lights](https://images-na.ssl-images-amazon.com/images/I/316lfqtujYL.jpg)
 
+       Fig.15 LED Lights[15]
 
 ## Estimated cost of the project
 |components|cost|
