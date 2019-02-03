@@ -9,29 +9,29 @@ User : Customers(Farmers)
 
 ## Table 1 :- Questions
 
-| Questions such as | This question helps the designer to |
-|---|---|
-|1. What are the functions that are to be done by the robot?|
-|2. Whether bot should dig the soil before sowing?| 
-|3. How many seeds should it leave at once?|
-|4. Should it be wireless?| Identify client's objective |
-|5. What should be the minimum amount of water it should hold?|
-|6. What should be the size of bot?|
+| Questions such as | Answers|This question helps the designer to |
+|---|---|:---|
+|1. What are the functions that are to be done by the robot?|Sowing,digging and watering|
+|2. Whether bot should dig the soil before sowing?| Yes|
+|3. How many seeds should it leave at once?|One|
+|4. Should it be wireless?| Yes | Identify client's objective |
+|5. What is the depth for sowing the seeds?|Based on type of seed|
+|6. What should be the size of bot?|It should be portale|
 |  |
-|7. How much should it cost ?|
-|8. What is the depth for sowing the seeds?|
-|9. What should be the maximum range of the wireless controller? |Identify constraints |
-|10. How long it should work? | 	
-|11. what is the storage capacity that the bot should have?|
+|7. How much should it cost ?|Within Rs.4000/-
+|8. What should be the minimum amount of water it should hold?|Two liters|
+|9. What should be the maximum range of the wireless controller? |Five sq feet|Identify constraints |
+|10. How long it should work? |Three hours continuously| 	
+|11. what is the storage capacity that the bot should have?|It should hold 300 grams|
 ||
-|12. Whether the bot should sense and intimate after sowing all its seeds ?|
-|13. Should it also show the number of seeds sowed?| 
-|14. Should it sense the moisture level in the soil? |
-|15. Should it give an alert and stop if there is an obstacle?|Establish functions |
-|16. Whether the bot should work on single type of soil ?|
-|17. How many lanes should it work at once?|
-|18. What should be the mode of interaction with the operator? |
-|19. What all other data should store with it?|
+|12. Whether the bot should sense and intimate after sowing all its seeds ?|Yes|
+|13. Should it also show the number of seeds sowed?| Yes|
+|14. Should it sense the moisture level in the soil? |Not compulsory|
+|15. Should it give an alert and stop if there is an obstacle?|Yes|Establish functions |
+|16. Whether the bot should work on single type of soil ?|No|
+|17. How many lanes should it work at once?|Based on size of lane|
+|18. What should be the mode of interaction with the operator? ||
+|19. What all other data should store with it?||
 
 # Seed Sowing Bot
 
