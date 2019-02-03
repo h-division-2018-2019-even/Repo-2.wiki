@@ -84,6 +84,7 @@ The real power required for machine equipment depends on the resistance to the m
 |19.|WiFi Module |Captures surrounding wifi signal |https://www.amazon.in/Lolin-NodeMCU-ESP8266-CP2102-Wireless/dp/B010O1G1ES/ref=sr_1_1?s=industrial&ie=UTF8&qid=1535568664&sr=1-1&keywords=wifi+module+for+arduino|
 
 
+## Components needed for the design:
  ### Arduino UNO :
 
 Arduino is an open-source electronics platform based on easy-to-use hardware and software. Arduino boards are able to read inputs. Arduino Uno is a microcontroller board based on the ATmega328P (datasheet). It has 14 digital input/output pins (of which 6 can be used as PWM outputs), 6 analog inputs, a 16 MHz quartz crystal, a USB connection, a power jack, an ICSP header and a reset button. It contains everything needed to support the microcontroller; simply connect it to a computer with a USB cable or power it with a AC-to-DC adapter or battery to get started.. You can tinker with your UNO without worring too much about doing something wrong, worst case scenario you can replace the chip for a few dollars and start over again. "Uno" means one in Italian and was chosen to mark the release of Arduino Software (IDE) 1.0. The Uno board and version 1.0 of Arduino Software (IDE) were the reference versions of Arduino, now evolved to newer releases. The Uno board is the first in a series of USB Arduino boards, and the reference model for the Arduino platform; for an extensive list of current, past or outdated boards see the Arduino index of boards. You can find here your board warranty informations. Getting Started You can find in the Getting Started section all the information you need to configure your board, use the Arduino Software (IDE), and start tinker with coding and electronics [16]
@@ -186,17 +187,7 @@ It is a two-lead semiconductor light source. light-emitting diode (LED) is a two
        Fig.15 LED Lights[15]
 
 ## Estimated cost of the project
-|components|cost|
-|---|---|
-|Arduino UNO|	450.00|
-|Arduino motor shield r3|450|
-|Stepper motor	|947|
-| IR sensor | 60|
-|Servo motor|	300|
-|Jumper wires	|30|
-|Breadboard	|78|
-|Wheels	       |295|
-|LED lights	|30|
+The Budget of our project will be nearly INR 4000.
 
 ### Bibliography:
 1. the Seed Spreader| https://www.instructables.com/id/Seed-Spreading-Robot/
