@@ -102,7 +102,8 @@ Variety - There is a wide range of sizes and torque ratings
 Simple to control - using logic level pulses from a microcontroller or a dedicated servo controller[77] 
  required in the mechanism for rotation
 by a specific angle for dropping a single seed at a time
-https://camo.githubusercontent.com/ad4db42550532842fe13139033848988bba5db69/687474703a2f2f7777772e6a73756d6f2e636f6d2f6d673939352d736572766f2d6d6f746f722d616e616c6f672d313730312d36352d422e6a7067
+
+![Servo Motors](https://www.rhydolabz.com/bmz_cache/e/e1439cfc15e4e7e3c4603767e207c13b.image.317x317.jpg)
 
 ### Environment sensing
 Explain the functioning of environment sensing technique used by FIREBIRD V
