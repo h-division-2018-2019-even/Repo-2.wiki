@@ -60,21 +60,17 @@ User : Customers(Farmers)
 |Detecting Obstacles|**|1|1|1|3|
 |User friendly|1|**|0|0|1|
 |Detecting moisture level|0|1|**|1|2|
-|It should be wireless|1|0|1|**|2|
+|It should be wireless|1|1|1|**|3|
 
 ## Decreasing order of Objectives:
-1.Detecting Obstacles
-
-2.It should be wireless
-
-3.Detecting moisture level
-
-4.User friendly
-
+1.User friendly\
+2.Detecting moisture level\
+3.Detecting Obstacles\
+4.It should be wireless\
 
 ## Problem definition version 1.1:
 
-The main objective of bot is that it should detect the obstacles.The bot should be wireless and it should detect the moisture level The bot should be user friendly.
+The main objective of bot is that it should be wireless.The bot should be able to detect the obstacles and it should detect the moisture level The bot should be user friendly.
 
 ## Constraints
 1.Cost of bot should be within Rs.4000/-\
@@ -91,7 +87,7 @@ The main objective of bot is that it should detect the obstacles.The bot should 
 
 ## Problem definition version 1.2:
 
-The main objective of bot is that it should detect the obstacles.The bot should be wireless and it should detect the moisture level The bot should be user friendly.The cost bot must be within Rs.4000/- and The bot should work for continuously for three hours.The bot should work on minimum two types of soils i.e on black soil and red soil and weight of bot must not exceed 4 kg.Capacity of container should be in such a way that it should hold 100 grams of seeds.The bot should hold 300 ml of water.
+The main objective of bot is that it should be wireless.The bot should be able to detect the obstacles and it should detect the moisture level The bot should be user friendly.The cost bot must be within Rs.4000/- and The bot should work for continuously for three hours.The bot should work on minimum two types of soils i.e on black soil and red soil and weight of bot must not exceed 4 kg.Capacity of container should be in such a way that it should hold 100 grams of seeds.The bot should hold 300 ml of water.
 
 ## Functions:
 
@@ -104,7 +100,7 @@ The main objective of bot is that it should detect the obstacles.The bot should 
 
 ## Problem definition version 1.3:
 
-The main objective of bot is that it should detect the obstacles.The bot should be wireless and it should detect the moisture level The bot should be user friendly.The cost bot must be within Rs.4000/- and The bot should work for continuously for three hours.The bot should work on minimum two types of soils i.e on black soil and red soil and weight of bot must not exceed 4 kg.Capacity of container should be in such a way that it should hold 100 grams of seeds.The bot should hold 300 ml of water.The bot performs digging and sowing simultaneously and the bot Covers the area sowed with sand after sowing each seed along with Watering it.The bot even shows the details of number of the seeds sowed. the bot asks user to enter the distance between two consequent seeds to be sowed
+The main objective of bot is that it should be wireless.The bot should be able to detect the obstacles and it should detect the moisture level The bot should be user friendly.The cost bot must be within Rs.4000/- and The bot should work for continuously for three hours.The bot should work on minimum two types of soils i.e on black soil and red soil and weight of bot must not exceed 4 kg.Capacity of container should be in such a way that it should hold 100 grams of seeds.The bot should hold 300 ml of water.The bot performs digging and sowing simultaneously and the bot Covers the area sowed with sand after sowing each seed along with Watering it.The bot even shows the details of number of the seeds sowed. the bot asks user to enter the distance between two consequent seeds to be sowed
 
 
 
