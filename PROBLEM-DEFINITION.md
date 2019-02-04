@@ -46,13 +46,13 @@ User : Customers(Farmers)
 
 ## Objectives
 
-1. User friendly
+1.It should be wireless\ 
 
-2. It should be wireless
+2.Detecting Obstacles\
 
-3. Detecting Obstacles
+3.Detecting moisture level\
 
-4. Detecting moisture level
+4.User friendly 
 
 ## Table 3: Pair-wise Comparision Chart(PCC)
 |Objectives|Detecting Obstacles|User friendly|Detecting moisture level|It should be wireless|Total|
