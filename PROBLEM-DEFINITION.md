@@ -46,12 +46,9 @@ User : Customers(Farmers)
 
 ## Objectives
 
-1.It should be wireless
-
-2.Detecting Obstacles
-
-3.Detecting moisture level
-
+1.It should be wireless\
+2.Detecting Obstacles\
+3.Detecting moisture level\
 4.User friendly 
 
 ## Table 3: Pair-wise Comparision Chart(PCC)
@@ -74,15 +71,10 @@ The main objective of bot is that it should be wireless.The bot should be able t
 
 ## Constraints
 1.Cost of bot should be within Rs.4000/-\
-
 2.The bot should work continuously for three hours.\
-
 3.Bot should work on minimum two types of soils i.e black soil and red soil \
-
 4.Weight of the bot should not be more than 4 kg.\
-
 5.Capacity of container should be in such a way that it should hold 100 grams of seeds.\
-
 6.The bot should hold 300 ml of water.
 
 ## Problem definition version 1.2:
