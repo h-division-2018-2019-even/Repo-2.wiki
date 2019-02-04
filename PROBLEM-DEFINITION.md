@@ -93,7 +93,7 @@ The main objective of bot is that it should be wireless.The bot should be able t
 
 1.The bot performs digging,sowing and watering. 
 
-2.The bot Covers the area sowed with sand after sowing each seed.
+2.The bot Covers the area sowed with soil after sowing each seed.
 
 3.The bot detects moisture level of soil.
 
