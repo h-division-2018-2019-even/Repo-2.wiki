@@ -67,7 +67,7 @@ User : Customers(Farmers)
 
 2.Detecting Obstacles
 
-3. Portable
+3.Portable
 
 4.User friendly 
 
