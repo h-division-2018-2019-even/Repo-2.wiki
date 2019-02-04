@@ -36,12 +36,11 @@ User : Customers(Farmers)
 ## Table 2 :  Basic research and customer interaction
 | Observation and from literature survey | Requirements |
 |---|----|
-| Based on the types of lands used for sowing |  caterpillar track should be used instead of tyres |
-| Whether conditions will sowing the seeds | Highly durable material should be used in order to not degrade easily|
-| moisture content of the soil | It varies with the seed to be sowed | 
-| literacy of the person using it | It should be user friendly for the user|
-|The difficulty to plough the soil | It should be of high power |
-|Distance between two seeds | It varies with seeds and should be variable easily|
+| So that the bot moves easily|  caterpillar track should be used instead of tyres |
+| Long time efficient | Highly durable material should be used in order to not degrade easily|
+| For proper watering| Detecting the moisture level | 
+| Convenient to use | It should be portable|
+|Reduces manual work |Covers the land with sand after sowing for each time|
 
 
 
