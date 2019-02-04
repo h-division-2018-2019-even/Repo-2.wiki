@@ -10,7 +10,7 @@ User : Customers(Farmers)
 ## Table 1 :- Questions
 
 | Questions such as | Answers|This question helps the designer to |
-|---|---|:---| 
+|---|---|---| 
 |1. Whether bot should dig the soil before sowing?| Yes|
 |2. How many seeds should it leave at once?|One|
 |3. Should it be wireless?| Yes | Identify client's objective |
@@ -21,7 +21,7 @@ User : Customers(Farmers)
 |7. What should be the minimum amount of water it should hold?|300 ml|
 |8. What should be the maximum range of the wireless controller? |Five sq feet|Identify constraints |
 |9. How long it should work? |Three hours continuously| 	
-|10. what is the storage capacity that the bot should have?|It should hold 100 grams|
+|10. What is the storage capacity that the bot should have?|It should hold 100 grams|
 ||
 |11. Whether the bot should sense and intimate after sowing all its seeds ?|Yes|
 |12. Should it also show the number of seeds sowed?| Yes|
@@ -40,15 +40,18 @@ User : Customers(Farmers)
 | Long time efficient | Highly durable material should be used in order to not degrade easily|
 | For proper watering| Detecting the moisture level | 
 | Convenient to use | It should be portable|
-|Reduces manual work |Covers the land with sand after sowing for each time|
+|Reduces manual work |Covers the land with soil after sowing for each time|
 
 
 
 ## Objectives
 
-1. User friendly\
-2. It should be wireless\
-3. Detecting Obstacles\
+1. User friendly
+
+2. It should be wireless
+
+3. Detecting Obstacles
+
 4. Detecting moisture level
 
 ## Table 3: Pair-wise Comparision Chart(PCC)
@@ -60,11 +63,11 @@ User : Customers(Farmers)
 |It should be wireless|1|0|1|**|2|
 
 ## Decreasing order of Objectives:
-1.Detecting Obstacles\
+1.Detecting Obstacles
 
-2.It should be wireless\
+2.It should be wireless
 
-3.Detecting moisture level\
+3.Detecting moisture level
 
 4.User friendly
 
