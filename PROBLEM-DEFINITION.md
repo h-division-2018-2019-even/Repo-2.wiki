@@ -97,15 +97,11 @@ The main objective of bot is that it should be wireless.The bot should be able t
 
 3.The bot detects moisture level of soil.
 
-4.The bot shows the details of number of seeds sowed.
-
-5.The bot shows the details of functions it has done.
-
-6.The bot alerts the user once the container gets empty.
+4.The bot alerts the user once it has done with all its functions.
 
 ## Problem definition version 1.3:
 
-The main objective of bot is that it should be wireless.The bot should be able to detect the obstacles and it should be portable.The bot should be user friendly.The cost bot must be within Rs.4000/- and The bot should work for continuously for three hours.The bot should work on minimum two types of soils i.e on black soil and red soil and weight of bot must not exceed 4 kg.The bot performs digging and sowing simultaneously and the bot Covers the area sowed with sand after sowing each seed along with Watering it.The bot even shows the details of number of the seeds sowed.The bot shows the details of functions it has done and the bot alerts the user once the container gets empty.
+The main objective of bot is that it should be wireless.The bot should be able to detect the obstacles and it should be portable.The bot should be user friendly.The cost bot must be within Rs.4000/- and The bot should work for continuously for three hours.The bot should work on minimum two types of soils i.e on black soil and red soil and weight of bot must not exceed 4 kg.The bot performs digging and sowing simultaneously and the bot Covers the area sowed with soil after sowing each seed along with Watering it.The bot alerts the user once it has done with all its functions.
 
 
 
