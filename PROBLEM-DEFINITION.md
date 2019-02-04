@@ -50,16 +50,16 @@ User : Customers(Farmers)
 
 2.Detecting Obstacles 
 
-3.Detecting moisture level
+3.Portable
 
 4.User friendly 
 
 ## Table 3: Pair-wise Comparision Chart(PCC)
-|Objectives|Detecting Obstacles|User friendly|Detecting moisture level|It should be wireless|Total|
+|Objectives|Detecting Obstacles|User friendly|portable|It should be wireless|Total|
 |:-----|:-----|:-----|:-----|:-----|:------|
 |Detecting Obstacles|**|1|1|1|3|
 |User friendly|1|**|0|0|1|
-|Detecting moisture level|0|1|**|1|2|
+|portable|0|1|**|1|2|
 |It should be wireless|1|1|1|**|3|
 
 ## Decreasing order of Objectives:
@@ -67,14 +67,14 @@ User : Customers(Farmers)
 
 2.Detecting Obstacles
 
-3.Detecting moisture level
+3. Portable
 
 4.User friendly 
 
 
 ## Problem definition version 1.1:
 
-The main objective of bot is that it should be wireless.The bot should be able to detect the obstacles and it should detect the moisture level The bot should be user friendly.
+The main objective of bot is that it should be wireless.The bot should be able to detect the obstacles and it should be portable.The bot should be user friendly.
 
 ## Constraints
 1.Cost of bot should be within Rs.4000/-
@@ -85,31 +85,27 @@ The main objective of bot is that it should be wireless.The bot should be able t
 
 4.Weight of the bot should not be more than 4 kg.
 
-5.Capacity of container should be in such a way that it should hold 100 grams of seeds.
-
-6.The bot should hold 300 ml of water.
-
 ## Problem definition version 1.2:
 
-The main objective of bot is that it should be wireless.The bot should be able to detect the obstacles and it should detect the moisture level The bot should be user friendly.The cost bot must be within Rs.4000/- and The bot should work for continuously for three hours.The bot should work on minimum two types of soils i.e on black soil and red soil and weight of bot must not exceed 4 kg.Capacity of container should be in such a way that it should hold 100 grams of seeds.The bot should hold 300 ml of water.
+The main objective of bot is that it should be wireless.The bot should be able to detect the obstacles and it should be portable.The bot should be user friendly.The cost bot must be within Rs.4000/- and The bot should work for continuously for three hours.The bot should work on minimum two types of soils i.e on black soil and red soil and weight of bot must not exceed 4 kg.
 
 ## Functions:
 
-1.Sowing 
+1.The bot performs digging,sowing and watering. 
 
-2.Digging
+2.The bot Covers the area sowed with sand after sowing each seed.
 
-3.The bot Covers the area sowed with sand after sowing each seed
+3.The bot detects moisture level of soil.
 
-4.Watering
+4.The bot shows the details of number of seeds sowed.
 
-5.The bot shows the details of number of seeds sowed
+5.The bot shows the details of functions it has done.
 
-6.Asks user to enter the distance between two consequent seeds to be sowed
+6.The bot alerts the user once the container gets empty.
 
 ## Problem definition version 1.3:
 
-The main objective of bot is that it should be wireless.The bot should be able to detect the obstacles and it should detect the moisture level The bot should be user friendly.The cost bot must be within Rs.4000/- and The bot should work for continuously for three hours.The bot should work on minimum two types of soils i.e on black soil and red soil and weight of bot must not exceed 4 kg.Capacity of container should be in such a way that it should hold 100 grams of seeds.The bot should hold 300 ml of water.The bot performs digging and sowing simultaneously and the bot Covers the area sowed with sand after sowing each seed along with Watering it.The bot even shows the details of number of the seeds sowed. the bot asks user to enter the distance between two consequent seeds to be sowed
+The main objective of bot is that it should be wireless.The bot should be able to detect the obstacles and it should be portable.The bot should be user friendly.The cost bot must be within Rs.4000/- and The bot should work for continuously for three hours.The bot should work on minimum two types of soils i.e on black soil and red soil and weight of bot must not exceed 4 kg.The bot performs digging and sowing simultaneously and the bot Covers the area sowed with sand after sowing each seed along with Watering it.The bot even shows the details of number of the seeds sowed.The bot shows the details of functions it has done and the bot alerts the user once the container gets empty.
 
 
 
