@@ -48,54 +48,47 @@ User : Customers(Farmers)
 
 
 ## Objectives
-1. Durable to hard hits
 
-2. Waterproof
- 
-3. High capacity of container
-
-4. User friendly
-
-5. Sow varies types and size of seeds
- 
-6. watering at the same time
-
-7. All terrain movable
-
-8. Detecting Obstacles
+1. User friendly\
+2. water resistant\
+3. Detecting Obstacles\
+4. Use the material that should sustain in sun
 
 ## Table 3: Pair-wise Comparision Chart(PCC)
-|Objectives|Detecting Obstacles|User friendly|Capacity|Sow seeds of various types and sizes|Watering along with sowing|Total|
-|:-----|:-----|:-----|:-----|:-----|:------|:-----|
-|Detecting Obstacles|**|1|1|0|1|3|
-|User friendly|1|**|0|0|0|1|
-|Capacity|0|1|**|0|1|2|
-|Sow seeds of various types and sizes|1|1|1|**|1|4|
-|Watering along with sowing|1|1|1|0|**|3|
+|Objectives|Detecting Obstacles|User friendly|Use the material that should sustain in sun|water resistant|Total|
+|:-----|:-----|:-----|:-----|:-----|:------|
+|Detecting Obstacles|**|1|1|1|3|
+|User friendly|1|**|1|0|2|
+|Use the material that should sustain in sun|0|1|**|0|1|
+|water resistant|1|1|0|**|2|
 
 ## Decreasing order of Objectives:
-1.Sow seeds of various types and sizes
+1.Detecting Obstacles\
 
-2.User friendly
+2.User friendly\
 
-3.Capacity
+3.water resistant\
 
-4.Detecting Obstacles
+4.Use the material that should sustain in sun
 
-5.Watering along with sowing
+
 
 ## Problem definition version 1.1:
 
-The main objective of bot is that it should sow seeds of various types and sizes and watering should be done after sowing each seed.The bot even should detect the obstacles and it's capacity should be more.It should be portable. 
+The main objective of bot is that it should detect the obstacles.The bot should be user friendly and it should be water resistant and the bot should work effectively even in hot sun. 
 
 ## Constraints
-1.Cost of bot should be within Rs.4000/-
+1.Cost of bot should be within Rs.4000/-\
 
-2.The bot should work continuously for three hours.
+2.The bot should work continuously for three hours.\
 
-3.Bot should work on minimum two types of soils.
+3.Bot should work on minimum two types of soils i.e black soil and \
 
-4.Weight of the bot should not be more than 4 kg.
+4.Weight of the bot should not be more than 4 kg.\
+
+5.Capacity of container should be in such a way that it should hold 100 grams of seeds.\
+
+6.The bot should hold 300 ml of water.
 
 ## Problem definition version 1.2:
 
@@ -103,9 +96,12 @@ The main objective of bot is that it should sow seeds of various types and sizes
 
 ## Functions:
 
-1.Digging and sowing at a time\
-2.The bot Covers the area sowed with sand after sowing each seed along with Watering it\
-3.The bot shows the details of number of seeds sowed
+1.Sowing at a time\
+2.Digging\
+3.The bot Covers the area sowed with sand after sowing each seed\
+4.Watering\
+5.The bot shows the details of number of seeds sowed\
+6.Asks user to enter the distance between two consequent seeds to be sowed\
 
 ## Problem definition version 1.3:
 
