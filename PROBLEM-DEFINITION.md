@@ -19,7 +19,7 @@ User : Customers(Farmers)
 |6. What should be the size of bot?|It should be portable|
 |  |
 |7. How much should it cost ?|Within Rs.4000/-|
-|8. What should be the minimum amount of water it should hold?|Two liters|
+|8. What should be the minimum amount of water it should hold?|Half liters|
 |9. What should be the maximum range of the wireless controller? |Five sq feet|Identify constraints |
 |10. How long it should work? |Three hours continuously| 	
 |11. what is the storage capacity that the bot should have?|It should hold 300 grams|
