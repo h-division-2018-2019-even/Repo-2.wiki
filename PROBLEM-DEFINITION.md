@@ -30,8 +30,8 @@ User : Customers(Farmers)
 |15. Should it give an alert and stop if there is an obstacle?|Yes|Establish functions |
 |16. Whether the bot should work on single type of soil ?|No|
 |17. How many lanes should it work at once?|Based on size of lane|
-|18. What should be the mode of interaction with the operator? ||
-|19. What all other data should store with it?||
+|18. What should be the mode of interaction with the operator? |codes will be the mode of interaction with the operator|
+|19. What all other data should store with it?|Data such as how much water to be used after sowing of each seed|
 
 # Seed Sowing Bot
 
