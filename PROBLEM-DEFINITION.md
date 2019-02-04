@@ -46,11 +46,11 @@ User : Customers(Farmers)
 
 ## Objectives
 
-1.It should be wireless\ 
+1.It should be wireless
 
-2.Detecting Obstacles\
+2.Detecting Obstacles
 
-3.Detecting moisture level\
+3.Detecting moisture level
 
 4.User friendly 
 
