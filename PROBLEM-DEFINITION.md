@@ -60,10 +60,11 @@ User : Customers(Farmers)
 |It should be wireless|1|1|1|**|3|
 
 ## Decreasing order of Objectives:
-1.User friendly\
-2.Detecting moisture level\
-3.Detecting Obstacles\
-4.It should be wireless\
+1.It should be wireless\
+2.Detecting Obstacles\
+3.Detecting moisture level\
+4.User friendly 
+
 
 ## Problem definition version 1.1:
 
