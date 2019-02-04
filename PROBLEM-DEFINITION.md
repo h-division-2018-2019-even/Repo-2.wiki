@@ -95,7 +95,7 @@ The main objective of bot is that it should be wireless.The bot should be able t
 
 ## Functions:
 
-1.Sowing at a time
+1.Sowing 
 
 2.Digging
 
