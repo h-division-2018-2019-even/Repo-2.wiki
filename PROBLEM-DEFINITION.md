@@ -74,7 +74,7 @@ User : Customers(Farmers)
 
 ## Problem definition version 1.1:
 
-The main objective of bot is that it should be wireless.The bot should be able to detect the obstacles and it should be portable.The bot should be user friendly.
+Design the bot which is wireless.The bot should be able to detect the obstacles and it should be portable.The bot should be user friendly.
 
 ## Constraints
 1.Cost of bot should be within Rs.4000/-
@@ -87,7 +87,7 @@ The main objective of bot is that it should be wireless.The bot should be able t
 
 ## Problem definition version 1.2:
 
-The main objective of bot is that it should be wireless.The bot should be able to detect the obstacles and it should be portable.The bot should be user friendly.The cost bot must be within Rs.4000/- and The bot should work for continuously for three hours.The bot should work on minimum two types of soils i.e on black soil and red soil and weight of bot must not exceed 4 kg.
+Design the bot which is wireless.The bot should be able to detect the obstacles and it should be portable.The bot should be user friendly.The cost bot must be within Rs.4000/- and the bot should work for continuously for three hours and weight of bot must not exceed 4 kg.
 
 ## Functions:
 
@@ -101,7 +101,7 @@ The main objective of bot is that it should be wireless.The bot should be able t
 
 ## Problem definition version 1.3:
 
-The main objective of bot is that it should be wireless.The bot should be able to detect the obstacles and it should be portable.The bot should be user friendly.The cost bot must be within Rs.4000/- and The bot should work for continuously for three hours.The bot should work on minimum two types of soils i.e on black soil and red soil and weight of bot must not exceed 4 kg.The bot performs digging and sowing simultaneously and the bot Covers the area sowed with soil after sowing each seed along with Watering it.The bot alerts the user once it has done with all its functions.
+Design the bot which is wireless.The bot should be able to detect the obstacles and it should be portable.The bot should be user friendly.The cost bot must be within Rs.4000/- and the bot should work continuously for three hours and weight of bot must not exceed 4 kg.The bot performs digging and sowing simultaneously and the bot Covers the area sowed with soil after sowing each seed along with Watering it.The bot alerts the user once it has done with all its functions.
 
 
 
