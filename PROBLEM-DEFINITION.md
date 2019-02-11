@@ -52,24 +52,29 @@ User : Customers(Farmers)
 
 3.Portable
 
-4.User friendly 
+4.Water resistant
+
+5.User friendly 
 
 ## Table 3: Pair-wise Comparision Chart(PCC)
-|Objectives|Detecting Obstacles|User friendly|portable|It should be wireless|Total|
-|:-----|:-----|:-----|:-----|:-----|:------|
-|Detecting Obstacles|**|1|1|1|3|
-|User friendly|1|**|0|0|1|
-|portable|0|1|**|1|2|
-|It should be wireless|1|1|1|**|3|
+|Objectives|Detecting Obstacles|User friendly|portable|It should be wireless|Water resistant|Total|
+|:-----|:-----|:-----|:-----|:-----|:------|:-----|
+|Detecting Obstacles|**|1|1|1|0|3|
+|User friendly|1|**|0|0|0|1|
+|portable|0|1|**|1|1|3|
+|It should be wireless|1|1|1|**|1|4|
+|Water resistant|1|1|0|0|**|2|
 
 ## Decreasing order of Objectives:
 1.It should be wireless
 
 2.Detecting Obstacles
 
-3.Portable
+3.Water resistant
 
-4.User friendly 
+4.Portable
+
+5.User friendly 
 
 
 ## Problem definition version 1.1:
