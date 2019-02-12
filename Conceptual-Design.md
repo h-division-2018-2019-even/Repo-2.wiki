@@ -16,5 +16,17 @@
 
 6.Intimating completion of work 
 
+|User action|System behavior|
+|:---|:---|
+|On the bot|--|
+|--|The bot gets turn on and asks for loading|
+|Loading seeds and water|--|
+|--|Senses seeds and starts digging,sowing and covering with soil along with watering(Intimates user once all the task is done)|
+|Entering the distance between two consecutive seeds|--|
+|--|Proceeds|
+|--|stops and alerts user if any obstacle is found|
+|Off the button|--|
+|--|The bot gets turn off|
+
 
                                               
