@@ -37,3 +37,18 @@
 
 ## Glass Box
 <img width="4841" alt="glass box capture" src="https://user-images.githubusercontent.com/46992509/52722076-f0bafc80-2fd0-11e9-9720-dccf012c2fc6.PNG">
+
+
+
+## Morphological chart
+
+|Functions|Method-1|Method-2|Method-3|
+|:---|:---|:---|:---|
+|Movement|Wheels|Caterpillar track|Wheels with moving chain|
+|Mode of digging|Using spokes|Cultivator|Plough||
+|Watering mechanism|Sprinkler|Drip|Tank having many tiny holes together|
+|Mode of covering with soil|Triangular plate|Rectangular strip|| 
+
+
+
+
