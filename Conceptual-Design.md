@@ -15,7 +15,7 @@
 5.Watering
 
 6.Intimating completion of work 
-
+## User action vs System behavior
 |User action|System behavior|
 |:---|:---|
 |On the bot|--|
@@ -29,11 +29,11 @@
 |--|The bot gets turn off|
 
 
- 
+## Function Tree
 <img width="2491" alt="capture1" src="https://user-images.githubusercontent.com/46992509/52717318-ded45c00-2fc6-11e9-9a9f-8e0c29b8a61d.PNG">                                  
 
 
 
 
-
+## Glass Box
 <img width="2841" alt="glass box capture" src="https://user-images.githubusercontent.com/46992509/52722076-f0bafc80-2fd0-11e9-9720-dccf012c2fc6.PNG">
