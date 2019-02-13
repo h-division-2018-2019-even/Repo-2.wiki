@@ -44,7 +44,7 @@
 
 |Functions|Method-1|Method-2|Method-3|
 |:---|:---|:---|:---|
-|Seed Distribution|A cone with a adjustable mouth at bottom|Turbine||
+|Seed Distribution|A cone with a adjustable mouth at bottom|Turbine|seeds sowed through the plough|
 | Movement|Wheels|Caterpillar track|Wheels with moving chain|
 |Mode of digging|Using spokes|Cultivator|Plough||
 | Watering mechanism|Sprinkler|Drip|Tank having many tiny holes together|
