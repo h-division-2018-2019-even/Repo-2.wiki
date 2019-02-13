@@ -48,7 +48,7 @@
 | Movement|Wheels|Caterpillar track|Wheels with moving chain|
 |Mode of digging|Using spokes|Cultivator|Plough||
 | Watering mechanism|Sprinkler|Drip|Tank having many tiny holes together|
-|Mode of covering with soil|Triangular plate|Rectangular strip|| 
+|Mode of covering with soil|Triangular plate|Rectangular strip|Roller| 
 
 
 
