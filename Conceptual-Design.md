@@ -44,9 +44,10 @@
 
 |Functions|Method-1|Method-2|Method-3|
 |:---|:---|:---|:---|
-|Movement|Wheels|Caterpillar track|Wheels with moving chain|
+|Seed Distribution|A cone with a adjustable mouth at bottom|Turbine||
+| Movement|Wheels|Caterpillar track|Wheels with moving chain|
 |Mode of digging|Using spokes|Cultivator|Plough||
-|Watering mechanism|Sprinkler|Drip|Tank having many tiny holes together|
+| Watering mechanism|Sprinkler|Drip|Tank having many tiny holes together|
 |Mode of covering with soil|Triangular plate|Rectangular strip|| 
 
 
