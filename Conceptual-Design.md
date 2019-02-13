@@ -36,4 +36,4 @@
 
 
 ## Glass Box
-<img width="2841" alt="glass box capture" src="https://user-images.githubusercontent.com/46992509/52722076-f0bafc80-2fd0-11e9-9720-dccf012c2fc6.PNG">
+<img width="4841" alt="glass box capture" src="https://user-images.githubusercontent.com/46992509/52722076-f0bafc80-2fd0-11e9-9720-dccf012c2fc6.PNG">
