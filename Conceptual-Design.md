@@ -29,4 +29,4 @@
 |--|The bot gets turn off|
 
 
-                                              
+ <img width="249" alt="capture1" src="https://user-images.githubusercontent.com/46992509/52717318-ded45c00-2fc6-11e9-9a9f-8e0c29b8a61d.PNG">                                    
