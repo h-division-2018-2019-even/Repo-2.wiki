@@ -57,7 +57,7 @@
 | Watering mechanism|Sprinkler ![](https://tse2.mm.bing.net/th?id=OIP.phnCC_stBACkaC5tc7R9WwHaE8&pid=15.1&P=0&w=254&h=170)|Drip ![](https://tse2.mm.bing.net/th?id=OIP.Fr1fAY0UEeXoupNZZ9IXjgHaE9&pid=15.1&P=0&w=231&h=155)|Tank with sprayer ![](https://tse1.mm.bing.net/th?id=OIP.uC4IxmcMXn9QPNaXoP4fJQHaHa&pid=15.1&P=0&w=300&h=300)|
 |Mode of covering with soil|Triangular plate|Rectangular strip |Roller ![](https://tse4.mm.bing.net/th?id=OIP.346AXatozvnQY0J-DY3Q_QHaFb&pid=15.1&P=0&w=214&h=158)|
 |Mode of communication|WIFI module![](https://tse4.mm.bing.net/th?id=OIP.8KC3yflHx85mPXdPy7P1YwHaHP&pid=15.1&P=0&w=164&h=161)|Bluetooth Module![](https://tse1.mm.bing.net/th?id=OIP.cbk0A_o7Hgt4K98qgxZZ5QHaFj&pid=15.1&P=0&w=203&h=153)| Wired ![](https://tse4.mm.bing.net/th?id=OIP.jzJs5x6l1xhG5AnPwBxp9wHaFj&pid=15.1&P=0&w=204&h=154) | voice controller ![](https://tse1.mm.bing.net/th?id=OIP.-CrMHcVJT8uplHUrEyRJLAHaHF&pid=15.1&P=0&w=157&h=151)| 
-|Detecting Obstacles |IR sensor ![](https://www.google.co.in/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwiPwc_8_LrgAhWUfH0KHbq6A3wQMwhBKAEwAQ&url=https%3A%2F%2Fwww.instructables.com%2Fid%2FInfra-Red-Obstacle-Detection%2F&psig=AOvVaw3RseUWmO3Vd07STy1z86r9&ust=1550225184434330&ictx=3&uact=3)|Laser Sensor Detector ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZB8-W_gh5cnFwr-t-3bkbH0fkOqCzgZUAjQzUY9V1W6ociPbz)|||
+|Detecting Obstacles |IR sensor ![](https://tse3.mm.bing.net/th?id=OIP.tu3BUo9QiIDFQdO0A-RZKAHaHa&pid=15.1&P=0&w=200&h=200)|Laser Sensor Detector ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZB8-W_gh5cnFwr-t-3bkbH0fkOqCzgZUAjQzUY9V1W6ociPbz)|Photo electric sensor||
 
 
 
