@@ -56,7 +56,7 @@
 |Mode of digging|Using spokes|Plough  ![](https://tse3.mm.bing.net/th?id=OIP.cVftLrDzHKVnJBOCnzwVrwHaFj&pid=15.1&P=0&w=225&h=169)||
 | Watering mechanism|Sprinkler ![](https://tse2.mm.bing.net/th?id=OIP.phnCC_stBACkaC5tc7R9WwHaE8&pid=15.1&P=0&w=254&h=170)|Drip ![](https://tse2.mm.bing.net/th?id=OIP.Fr1fAY0UEeXoupNZZ9IXjgHaE9&pid=15.1&P=0&w=231&h=155)|Tank with sprayer ![](https://tse1.mm.bing.net/th?id=OIP.uC4IxmcMXn9QPNaXoP4fJQHaHa&pid=15.1&P=0&w=300&h=300)|
 |Mode of covering with soil|Triangular plate|Rectangular strip |Roller ![](https://tse4.mm.bing.net/th?id=OIP.346AXatozvnQY0J-DY3Q_QHaFb&pid=15.1&P=0&w=214&h=158)|
-|Mode of communication|WIFI module![](https://tse4.mm.bing.net/th?id=OIP.8KC3yflHx85mPXdPy7P1YwHaHP&pid=15.1&P=0&w=164&h=161)|Bluetooth Module![](https://tse1.mm.bing.net/th?id=OIP.cbk0A_o7Hgt4K98qgxZZ5QHaFj&pid=15.1&P=0&w=203&h=153)| Wired ![](https://tse4.mm.bing.net/th?id=OIP.jzJs5x6l1xhG5AnPwBxp9wHaFj&pid=15.1&P=0&w=204&h=154) | voice controller ![](https://tse1.mm.bing.net/th?id=OIP.-CrMHcVJT8uplHUrEyRJLAHaHF&pid=15.1&P=0&w=157&h=151)|
+|Mode of communication|WIFI module![](https://tse4.mm.bing.net/th?id=OIP.8KC3yflHx85mPXdPy7P1YwHaHP&pid=15.1&P=0&w=164&h=161)|Bluetooth Module![](https://tse1.mm.bing.net/th?id=OIP.cbk0A_o7Hgt4K98qgxZZ5QHaFj&pid=15.1&P=0&w=203&h=153)| Wired ![](https://tse4.mm.bing.net/th?id=OIP.jzJs5x6l1xhG5AnPwBxp9wHaFj&pid=15.1&P=0&w=204&h=154) | voice controller ![](https://tse1.mm.bing.net/th?id=OIP.-CrMHcVJT8uplHUrEyRJLAHaHF&pid=15.1&P=0&w=157&h=151)| 
 
 
 
