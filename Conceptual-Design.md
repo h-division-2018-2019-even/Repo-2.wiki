@@ -20,8 +20,14 @@
 |On the bot|--|
 |--|The bot gets turn on and asks for loading|
 |Loading seeds and water|--|
-|--|Senses seeds and starts digging,sowing and covering with soil along with watering(Intimates user once all the task is done)|
-|Entering the distance between two consecutive seeds|--|
+|--|Digging|
+|--|Sowing|
+|--|Covering with soil|
+|--|Watering|
+|--|Stops and intimates user if any obstacle if found|
+|--|Alerts User once the entire task is done|
+|--|Asks user for entering the distance between seeds|
+|Enters the distance between two consecutive seeds|--|
 |--|Proceeds|
 |--|stops and alerts user if any obstacle is found|
 |Off the button|--|
