@@ -1,6 +1,6 @@
 ## Black Box Representation
 
-<img width="2550" alt="black box" src="https://user-images.githubusercontent.com/46992509/52777948-ecdbb880-306a-11e9-90d6-ada6e8783921.PNG">
+<img width="2522" alt="black box new" src="https://user-images.githubusercontent.com/46992509/52778124-4643e780-306b-11e9-893c-63e48514b603.PNG">
 
 ## Main functions of a system
 
