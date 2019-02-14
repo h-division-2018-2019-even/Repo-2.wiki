@@ -1,6 +1,6 @@
 ## Black Box Representation
 
-![](https://github.com/h-division-2018-2019-even/Repo-2/blob/master/Screenshot%20(11).png)
+<img width="2550" alt="black box" src="https://user-images.githubusercontent.com/46992509/52777948-ecdbb880-306a-11e9-90d6-ada6e8783921.PNG">
 
 ## Main functions of a system
 
