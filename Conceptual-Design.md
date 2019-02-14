@@ -43,7 +43,7 @@
 
 |Functions|Method-1|Method-2|Method-3|
 |:---|:---|:---|:---|
-|Seed Distribution|A cone with a adjustable mouth at bottom|Turbine  ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9ag-l63smeXmKe1kUw0bZE4NEF2BnMmiwPnr5HxkGajydiR0m)|seeds sowed through the plough ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSilgGcfYPEVUyP3nR_xw5f7QT_jYeWfZ_5gaDhgoj1sf6ZWI4_8g) |
+|Seed Distribution|A cone with a adjustable mouth at bottom ![](https://tse1.mm.bing.net/th?id=OIP.1SBwDMXmnESX9T9b7tRJawHaFj&pid=15.1&P=0&w=206&h=155)|Turbine  ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9ag-l63smeXmKe1kUw0bZE4NEF2BnMmiwPnr5HxkGajydiR0m)|seeds sowed through the plough ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSilgGcfYPEVUyP3nR_xw5f7QT_jYeWfZ_5gaDhgoj1sf6ZWI4_8g) |
 | Movement|Wheels ![](https://tse1.mm.bing.net/th?id=OIP.J3Rv1O8IaJQe-n83oL419AHaHa&pid=15.1&P=0&w=150&h=150)|Caterpillar track![](https://tse2.mm.bing.net/th?id=OIP.r2xK-mPtezETiPvupRneewHaFA&pid=15.1&P=0&w=245&h=167)|Wheels with moving chain ![](https://tse2.mm.bing.net/th?id=OIP.qjtNegzEYiq6WBBLh-exmgHaHa&pid=15.1&P=0&w=200&h=200)|
 |Mode of digging|Using spokes|Cultivator|Plough  ![](https://tse3.mm.bing.net/th?id=OIP.cVftLrDzHKVnJBOCnzwVrwHaFj&pid=15.1&P=0&w=225&h=169)||
 | Watering mechanism|Sprinkler ![](https://tse2.mm.bing.net/th?id=OIP.phnCC_stBACkaC5tc7R9WwHaE8&pid=15.1&P=0&w=254&h=170)|Drip ![](https://tse2.mm.bing.net/th?id=OIP.Fr1fAY0UEeXoupNZZ9IXjgHaE9&pid=15.1&P=0&w=231&h=155)|Tank having many tiny holes together ![](https://tse1.mm.bing.net/th?id=OIP.uC4IxmcMXn9QPNaXoP4fJQHaHa&pid=15.1&P=0&w=300&h=300)|
