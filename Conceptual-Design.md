@@ -7,7 +7,6 @@
 1.Digging
 
 2.Sowing
-
 3.Covering the area with soil
 
 4.Checking moisture level of soil
@@ -44,8 +43,8 @@
 
 |Functions|Method-1|Method-2|Method-3|
 |:---|:---|:---|:---|
-|Seed Distribution|A cone with a adjustable mouth at bottom|Turbine|seeds sowed through the plough|
-| Movement|Wheels|Caterpillar track|Wheels with moving chain|
+|Seed Distribution|A cone with a adjustable mouth at bottom|Turbine|seeds sowed through the plough  |
+| Movement|Wheels ![](https://tse1.mm.bing.net/th?id=OIP.J3Rv1O8IaJQe-n83oL419AHaHa&pid=15.1&P=0&w=150&h=150)|Caterpillar track![](https://tse2.mm.bing.net/th?id=OIP.r2xK-mPtezETiPvupRneewHaFA&pid=15.1&P=0&w=245&h=167)|Wheels with moving chain|
 |Mode of digging|Using spokes|Cultivator|Plough||
 | Watering mechanism|Sprinkler|Drip|Tank having many tiny holes together|
 |Mode of covering with soil|Triangular plate|Rectangular strip|Roller||
