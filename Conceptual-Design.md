@@ -43,7 +43,7 @@
 
 |Functions|Method-1|Method-2|Method-3|
 |:---|:---|:---|:---|
-|Seed Distribution|A cone with a adjustable mouth at bottom|Turbine![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9ag-l63smeXmKe1kUw0bZE4NEF2BnMmiwPnr5HxkGajydiR0m)|seeds sowed through the plough  |
+|Seed Distribution|A cone with a adjustable mouth at bottom|Turbine  ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9ag-l63smeXmKe1kUw0bZE4NEF2BnMmiwPnr5HxkGajydiR0m)|seeds sowed through the plough ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSilgGcfYPEVUyP3nR_xw5f7QT_jYeWfZ_5gaDhgoj1sf6ZWI4_8g) |
 | Movement|Wheels ![](https://tse1.mm.bing.net/th?id=OIP.J3Rv1O8IaJQe-n83oL419AHaHa&pid=15.1&P=0&w=150&h=150)|Caterpillar track![](https://tse2.mm.bing.net/th?id=OIP.r2xK-mPtezETiPvupRneewHaFA&pid=15.1&P=0&w=245&h=167)|Wheels with moving chain|
 |Mode of digging|Using spokes|Cultivator|Plough||
 | Watering mechanism|Sprinkler|Drip|Tank having many tiny holes together|
