@@ -1,4 +1,4 @@
-##  Below are the Identified and prioritized objectives 
+##  Below are the Identified and prioritized objectives for Seed Sowing Bot 
 
 1.It should be wireless 
 
@@ -20,6 +20,15 @@
 |Detecting Obstacles|8|
 
 
+## PUGH Chart
+
+|Objectives|Weightage|Design idea-1|Design idea-2|Design idea-3|Design idea-4|
+|:---|:---|:---|:---|:---|:---|
+|It should be wireless|9|||||
+|Portable|4|||||
+|Water resistant|6|||||
+|User friendly|3|||||
+|Detecting Obstacles|8|||||
 
 
 
