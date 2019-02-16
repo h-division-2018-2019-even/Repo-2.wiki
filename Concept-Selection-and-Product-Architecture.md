@@ -29,7 +29,38 @@
 |Water resistant|6|||||
 |User friendly|3|||||
 |Detecting Obstacles|8|||||
+|+Score||||||
+|-Score||||||
+|Total||||||
 
+The best Concept Design selected is 
+
+## Justification for PUGH Chart
+
+|Design Idea No|Objective|Score given|Justification|
+|:---|:---|:---|:---|
+||It should be wireless||| 
+||Detecting Obstacles||| 
+|1|Portable|||
+||Water resistant|||
+||User friendly|||
+||It should be wireless||| 
+||Detecting Obstacles||| 
+|2|Portable|||
+||Water resistant|||
+||User friendly|||
+||It should be wireless||| 
+||Detecting Obstacles||| 
+|3|Portable|||
+||Water resistant|||
+||User friendly|||
+||It should be wireless||| 
+||Detecting Obstacles||| 
+|4|Portable|||
+||Water resistant|||
+||User friendly|||
+
+## Selected Design
 
 
 
