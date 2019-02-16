@@ -14,9 +14,9 @@
 |Objectives|Weightage|
 |:---|:---|
 |It should be wireless|9|
-|Portable|6|
-|Water resistant|4|
-|User friendly| 5|
+|Portable|4|
+|Water resistant|6|
+|User friendly|3|
 |Detecting Obstacles|8|
 
 
