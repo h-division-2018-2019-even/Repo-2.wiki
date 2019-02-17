@@ -33,7 +33,8 @@
 |-Score||0|6|15|0|
 |Total||45|23|7|0|
 
-The best Concept Design selected is 
+### The best Concept Design selected is:Design-1
+
 
 ## Justification for PUGH Chart
 
@@ -73,37 +74,31 @@ The best Concept Design selected is
 
 ## System Interaction details table
 
-||Subsystem-1|||
-|:---|:---|:---|:---|
-||Subsystem-2|Subsystem-3|Subsystem-4|
-|Energy Interaction||||
-|Data Interaction||||
-|Material Interaction||||
-|Spatial Interaction||||
+||Subsystem-1||
+|:---|:---|:---|
+||Subsystem-2|Subsystem-3|
+|Energy Interaction|No|Yes|
+|Data Interaction|Yes|Yes|
+|Material Interaction|Yes|No|
+|Spatial Interaction|Yes|Yes|
 
-||Subsystem-2|||
-|:---|:---|:---|:---|
-||Subsystem-1|Subsystem-3|Subsystem-4|
-|Energy Interaction||||
-|Data Interaction||||
-|Material Interaction||||
-|Spatial Interaction||||
+### Explanation:
 
-||Subsystem-3|||
-|:---|:---|:---|:---|
-||Subsystem-1|Subsystem-2|Subsystem-4|
-|Energy Interaction||||
-|Data Interaction||||
-|Material Interaction||||
-|Spatial Interaction||||
+||Subsystem-2||
+|:---|:---|:---|
+||Subsystem-1|Subsystem-3|
+|Energy Interaction|No|Yes|
+|Data Interaction|Yes|Yes|
+|Material Interaction|Yes|No|
+|Spatial Interaction|Yes|No|
 
-||Subsystem-4|||
-|:---|:---|:---|:---|
-||Subsystem-1|Subsystem-2|Subsystem-3|
-|Energy Interaction||||
-|Data Interaction||||
-|Material Interaction||||
-|Spatial Interaction||||
+||Subsystem-3||
+|:---|:---|:---|
+||Subsystem-1|Subsystem-2|
+|Energy Interaction|Yes|No|
+|Data Interaction|Yes|Yes|
+|Material Interaction|No|Yes|
+|Spatial Interaction|No|Yes|
 
 
 
