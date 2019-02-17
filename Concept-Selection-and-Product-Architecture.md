@@ -1,6 +1,6 @@
 ##  Below are the Identified and prioritized objectives for Seed Sowing Bot 
 
-1.It should be wireless 
+1.Wireless 
 
 2.Detecting Obstacles 
 
@@ -13,7 +13,7 @@
 ## Assigning the weightage for the stated Objectives
 |Objectives|Weightage|
 |:---|:---|
-|It should be wireless|9|
+|Wireless|9|
 |Portable|4|
 |Water resistant|6|
 |User friendly|3|
@@ -24,7 +24,7 @@
 
 |Objectives|Weightage|Design idea-1|Design idea-2|Design idea-3|Design idea-4|
 |:---|:---|:---|:---|:---|:---|
-|It should be wireless|9|++|+|-| Datum|
+|Wireless|9|++|+|-| Datum|
 |Portable|4|+|+|0| Datum|
 |Water resistant|6|++|-|-| Datum|
 |User friendly|3|+|0|0| Datum|
@@ -40,20 +40,20 @@
 
 |Design Idea No|Objective|Score given|Justification|
 |:---|:---|:---|:---|
-||It should be wireless|18|| 
-||Detecting Obstacles|8|| 
-|1|Portable|4||
-||Water resistant|12||
-||User friendly|3||
-||It should be wireless|9|| 
-||Detecting Obstacles|16|| 
-|2|Portable|4||
-||Water resistant|-6||
+||Wireless|++|| 
+||Detecting Obstacles|+|| 
+|1|Portable|+|As it less bulkier than the datum|
+||Water resistant|++||
+||User friendly|+||
+||Wireless|+|| 
+||Detecting Obstacles|++|| 
+|2|Portable|+||
+||Water resistant|-||
 ||User friendly|0||
-||It should be wireless|-9|| 
-||Detecting Obstacles|16|| 
+||Wireless|-|| 
+||Detecting Obstacles|++|| 
 |3|Portable|0||
-||Water resistant|-6||
+||Water resistant|-||
 ||User friendly|0||
 
 
