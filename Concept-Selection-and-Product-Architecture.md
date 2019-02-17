@@ -24,14 +24,14 @@
 
 |Objectives|Weightage|Design idea-1|Design idea-2|Design idea-3|Design idea-4|
 |:---|:---|:---|:---|:---|:---|
-|It should be wireless|9|5|4|-2| Datum|
-|Portable|4|3|2|0| Datum|
-|Water resistant|6|4|-1|5| Datum|
-|User friendly|3|2|0|0| Datum|
-|Detecting Obstacles|8|6|3|-1| Datum|
-|+Score||135|68|30|0|
-|-Score||0|6|26|0|
-|Total||135|62|4|0|
+|It should be wireless|9|++|+|-| Datum|
+|Portable|4|+|+|0| Datum|
+|Water resistant|6|++|-|-| Datum|
+|User friendly|3|+|0|0| Datum|
+|Detecting Obstacles|8|+|++|++| Datum|
+|+Score||45|29|8|0|
+|-Score||0|6|15|0|
+|Total||45|23|7|0|
 
 The best Concept Design selected is 
 
@@ -57,6 +57,7 @@ The best Concept Design selected is
 
 
 ## Selected Design
+![](https://user-images.githubusercontent.com/46968429/52914347-2ae80f00-32ed-11e9-9f67-ff3a96da89d1.jpg)
 
 ## Clustering of sub-functions and functions into subsystem in glass box
 <img width="2782" alt="glass box" src="https://user-images.githubusercontent.com/46992509/52777869-c6b61880-306a-11e9-92d6-63fa06599d8d.PNG">
