@@ -24,14 +24,14 @@
 
 |Objectives|Weightage|Design idea-1|Design idea-2|Design idea-3|Design idea-4|
 |:---|:---|:---|:---|:---|:---|
-|It should be wireless|9|||||
-|Portable|4|||||
-|Water resistant|6|||||
-|User friendly|3|||||
-|Detecting Obstacles|8|||||
-|+Score||||||
-|-Score||||||
-|Total||||||
+|It should be wireless|9|5|4|-2| Datum|
+|Portable|4|3|2|0| Datum|
+|Water resistant|6|4|-1|5| Datum|
+|User friendly|3|2|0|0| Datum|
+|Detecting Obstacles|8|6|3|-1| Datum|
+|+Score||135|68|30|0|
+|-Score||0|6|26|0|
+|Total||135|62|4|0|
 
 The best Concept Design selected is 
 
