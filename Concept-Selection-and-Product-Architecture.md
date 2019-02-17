@@ -74,6 +74,7 @@
 ### Functional tree
 ![](https://github.com/h-division-2018-2019-even/Repo-2/blob/master/52777790-9d958800-306a-11e9-990d-98501f8dc03a.PNG)
 ### Component hierarchy
+![](https://github.com/h-division-2018-2019-even/Repo-2/blob/master/Component1.PNG)
 ## System Interaction details table
 
 ||Subsystem-1||
