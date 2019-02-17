@@ -74,7 +74,7 @@
 6.Caterpillar track
 
 7.Rotating plate With holes
-![](https://user-images.githubusercontent.com/46968429/52914347-2ae80f00-32ed-11e9-9f67-ff3a96da89d1.jpg)
+![](https://user-images.githubusercontent.com/46968429/52915441-28d87d00-32fa-11e9-8a6d-92b1ca647edb.jpg)
 
 ## Design 2
 1.Led
