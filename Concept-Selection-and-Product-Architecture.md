@@ -39,20 +39,20 @@ The best Concept Design selected is
 
 |Design Idea No|Objective|Score given|Justification|
 |:---|:---|:---|:---|
-||It should be wireless|5|| 
-||Detecting Obstacles|6|| 
-|1|Portable|2||
-||Water resistant|4||
-||User friendly|2||
-||It should be wireless|4|| 
-||Detecting Obstacles|3|| 
-|2|Portable|2||
-||Water resistant|-1||
+||It should be wireless|18|| 
+||Detecting Obstacles|8|| 
+|1|Portable|4||
+||Water resistant|12||
+||User friendly|3||
+||It should be wireless|9|| 
+||Detecting Obstacles|16|| 
+|2|Portable|4||
+||Water resistant|-6||
 ||User friendly|0||
-||It should be wireless|-2|| 
-||Detecting Obstacles|-1|| 
+||It should be wireless|-9|| 
+||Detecting Obstacles|16|| 
 |3|Portable|0||
-||Water resistant|5||
+||Water resistant|-6||
 ||User friendly|0||
 
 
