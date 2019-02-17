@@ -83,7 +83,7 @@
 |Spatial Interaction|No|Yes|
 
 ### Explanation:
-Between subsystem user authentication-1 and subsystem processing of seeds we observe that there is no energy interaction and spatial interaction but we observe that it involves data interaction and material interaction.Between subsystem processing of seeds and subsystem  user authentication-1 we observe that there is energy interaction,data interaction and spatial interaction but we observe that it  doesn't involve material interaction.
+Between subsystem user authentication-1 and subsystem processing of seeds we observe that there is no energy interaction and spatial interaction but we observe that it involves data interaction and material interaction.Between subsystem processing of seeds and subsystem  user authentication-2 we observe that there is energy interaction,data interaction and spatial interaction but we observe that it doesn't involve material interaction.
 
 
 ||Subsystem-2||
@@ -94,6 +94,9 @@ Between subsystem user authentication-1 and subsystem processing of seeds we obs
 |Material Interaction|Yes|No|
 |Spatial Interaction|No|No|
 
+### Explanation:
+Between subsystem processing of seeds and subsystem user authentication-1 we observe that there is no energy interaction and spatial interaction but we observe that it involves data interaction and material interaction.Between subsystem user authentication-1 and subsystem  user authentication-2 we observe that there is energy interaction,data interaction but we observe that it doesn't involve material interaction and spatial interaction .
+
 ||Subsystem-3||
 |:---|:---|:---|
 ||Subsystem-1|Subsystem-2|
@@ -102,6 +105,8 @@ Between subsystem user authentication-1 and subsystem processing of seeds we obs
 |Material Interaction|No|Yes|
 |Spatial Interaction|No|No|
 
+### Explanation:
+Between subsystem user authentication-2 and subsystem user authentication-1 we observe that there is energy interaction and data interaction but we observe that it doesn't involve spatial interaction and material interaction.Between subsystem user authentication-1 and subsystem processing of seeds we observe that there is no energy interaction and spatial interaction but we observe that it involves material interaction,data interaction. 
 
 
 
