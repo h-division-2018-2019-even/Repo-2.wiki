@@ -61,8 +61,7 @@
 |Alerting|LED ![](https://camo.githubusercontent.com/48352d1673d8ff0361cf2e7f36006b639aa5eac9/68747470733a2f2f696d616765732d6e612e73736c2d696d616765732d616d617a6f6e2e636f6d2f696d616765732f492f3331366c667174756a594c2e6a7067)|Buzzer ![](https://tse3.mm.bing.net/th?id=OIP.TFg--P6x52YGZeiBrEtTzwHaHa&pid=15.1&P=0&w=200&h=200)|Displaying the message ||
 
 ## Design 1
-![](![final](https://user-images.githubusercontent.com/46968429/52914347-2ae80f00-32ed-11e9-9f67-ff3a96da89d1.jpg))
-
+![](https://user-images.githubusercontent.com/46968429/52914347-2ae80f00-32ed-11e9-9f67-ff3a96da89d1.jpg)
 
 
 
