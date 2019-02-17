@@ -66,9 +66,9 @@
 ## Identified list of Subsystems: 
 |Sl. No|Subsystem name|
 |:---|:---|
-|1.|User Authentication|
+|1.|User Authentication-1|
 |2.|Processing of seeds|
-|3.|User Authentication|
+|3.|User Authentication-2|
 
 ## Functional tree Vs Component hierarchy
 
@@ -80,9 +80,11 @@
 |Energy Interaction|No|Yes|
 |Data Interaction|Yes|Yes|
 |Material Interaction|Yes|No|
-|Spatial Interaction|Yes|Yes|
+|Spatial Interaction|No|Yes|
 
 ### Explanation:
+Between subsystem user authentication-1 and subsystem processing of seeds we observe that there is no energy interaction and spatial interaction but we observe that it involves data interaction and material interaction.Between subsystem processing of seeds and subsystem  user authentication-1 we observe that there is energy interaction,data interaction and spatial interaction but we observe that it  doesn't involve material interaction.
+
 
 ||Subsystem-2||
 |:---|:---|:---|
@@ -90,7 +92,7 @@
 |Energy Interaction|No|Yes|
 |Data Interaction|Yes|Yes|
 |Material Interaction|Yes|No|
-|Spatial Interaction|Yes|No|
+|Spatial Interaction|No|No|
 
 ||Subsystem-3||
 |:---|:---|:---|
@@ -98,7 +100,7 @@
 |Energy Interaction|Yes|No|
 |Data Interaction|Yes|Yes|
 |Material Interaction|No|Yes|
-|Spatial Interaction|No|Yes|
+|Spatial Interaction|No|No|
 
 
 
