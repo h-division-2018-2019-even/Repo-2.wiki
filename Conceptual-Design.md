@@ -61,7 +61,64 @@
 |Alerting|LED ![](https://camo.githubusercontent.com/48352d1673d8ff0361cf2e7f36006b639aa5eac9/68747470733a2f2f696d616765732d6e612e73736c2d696d616765732d616d617a6f6e2e636f6d2f696d616765732f492f3331366c667174756a594c2e6a7067)|Buzzer ![](https://tse3.mm.bing.net/th?id=OIP.TFg--P6x52YGZeiBrEtTzwHaHa&pid=15.1&P=0&w=200&h=200)|Displaying the message ||
 
 ## Design 1
+1.Led and buzzer
+
+2.IR sensor
+
+3.WIFI module
+
+4.Roller
+
+5.Sprinkler
+
+6.Caterpillar track
+
+7.Rotating plate With holes
 ![](https://user-images.githubusercontent.com/46968429/52914347-2ae80f00-32ed-11e9-9f67-ff3a96da89d1.jpg)
 
+## Design 2
+1.Led
+
+2.Rectangular plates
+
+3.Drip
+
+4.Ultra Sonic Sensors
+
+5.Bluetooth module
+
+6.Track with a chain
+
+7. Turbine
+
+## Design 3
+1. Buzzer
+
+2.Triangular plate
+
+3.IR sensor
+
+4.Sprinkler
+
+5.WIFI module
+
+6.Tyres
+
+7.A cone with a adjustable mouth at bottom 
+
+## Design 4
+1.Tyres
+
+2.Rectangular plate
+
+3.Bluetooth module
+
+4.Tank with sprayer 
+
+5.Laser sensor
+
+6.Led
+
+7.seeds sowed through the plough 
 
 
