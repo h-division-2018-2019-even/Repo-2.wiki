@@ -25,13 +25,13 @@
 |Objectives|Weightage|Design idea-1|Design idea-2|Design idea-3|Design idea-4|
 |:---|:---|:---|:---|:---|:---|
 |Wireless|9|++|+|-| Datum|
-|Portable|4|+|+|0| Datum|
+|Portable|4|+|-|0| Datum|
 |Water resistant|6|++|-|-| Datum|
-|User friendly|3|+|0|0| Datum|
-|Detecting Obstacles|8|+|++|++| Datum|
-|+Score||45|29|8|0|
-|-Score||0|6|15|0|
-|Total||45|23|7|0|
+|User friendly|3|++|0|0| Datum|
+|Detecting Obstacles|8|-|++|++| Datum|
+|+Score||37|25|8|0|
+|-Score||8|10|15|0|
+|Total||29|15|7|0|
 
 ### The best Concept Design selected is:Design-1
 
@@ -40,21 +40,21 @@
 
 |Design Idea No|Objective|Score given|Justification|
 |:---|:---|:---|:---|
-||Wireless|++|| 
-||Detecting Obstacles|+|| 
+||Wireless|++|As the range of the WIFI module is more than the bluetooth module| 
+||Detecting Obstacles|-|Since the IR sensors can not work in the sunlight| 
 |1|Portable|+|As it less bulkier than the datum|
-||Water resistant|++||
-||User friendly|+||
-||Wireless|+|| 
-||Detecting Obstacles|++|| 
-|2|Portable|+||
-||Water resistant|-||
-||User friendly|0||
-||Wireless|-|| 
-||Detecting Obstacles|++|| 
-|3|Portable|0||
-||Water resistant|-||
-||User friendly|0||
+||Water resistant|++|Micro controller is beside the tank and also covered with the plastic|
+||User friendly|++|As it can also take the input of the distance between the seeds |
+||Wireless|+|As the range of the WIFI module is more than the bluetooth module| 
+||Detecting Obstacles|++|Since the ultra sonic sensors can also work in the sunlight| 
+|2|Portable|-|Due to the big turbine it is difficult for transportation|
+||Water resistant|-|Due to the big turbine the water can penetrate inside easily|
+||User friendly|0| It is same as the datum |
+||Wireless|-|It is wired| 
+||Detecting Obstacles|++|Since the ultra sonic sensors can also work in the sunlight| 
+|3|Portable|0|It is same as the datum|
+||Water resistant|-|As the micro controller is below the water and seed tank|
+||User friendly|0|It is same as the datum|
 
 
 ## Selected Design
