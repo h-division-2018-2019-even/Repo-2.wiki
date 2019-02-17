@@ -100,11 +100,9 @@
 
 4.Sprinkler
 
-5.WIFI module
+5.Tyres
 
-6.Tyres
-
-7.A cone with a adjustable mouth at bottom 
+6.A cone with a adjustable mouth at bottom 
 
 ## Design 4
 1.Tyres
