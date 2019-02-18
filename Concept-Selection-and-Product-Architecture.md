@@ -86,7 +86,16 @@
 |Spatial Interaction|No|Yes|
 
 ### Explanation:
-Between subsystem user authentication-1 and subsystem processing of seeds we observe that there is no energy interaction and spatial interaction but we observe that it involves data interaction and material interaction.Between subsystem processing of seeds and subsystem  user authentication-2 we observe that there is energy interaction,data interaction and spatial interaction but we observe that it doesn't involve material interaction.
+Between subsystem user authentication-1 and subsystem processing of seeds we observe:
+1.There is no energy interaction-No energy is transformed between two systems.
+2.There is no spatial interaction-No movements are noticed here.
+3.It involves data interaction-Asks for loading of seeds and water.
+4.It involves material interaction-Seeds and water are loaded.
+Between subsystem processing of seeds and subsystem  user authentication-2 we observe:
+1.There is energy interaction-Power transformation occurs between them.
+2.There is data interaction-Displays user once the entire task is done.
+3.There is spatial interaction-Moves in one direction,that is one degree of freedom it has. 
+4.It doesn't involve material interaction-No transfer of things is noticed.
 
 
 ||Subsystem-2||
@@ -98,7 +107,16 @@ Between subsystem user authentication-1 and subsystem processing of seeds we obs
 |Spatial Interaction|No|No|
 
 ### Explanation:
-Between subsystem processing of seeds and subsystem user authentication-1 we observe that there is no energy interaction and spatial interaction but we observe that it involves data interaction and material interaction.Between subsystem user authentication-1 and subsystem  user authentication-2 we observe that there is energy interaction,data interaction but we observe that it doesn't involve material interaction and spatial interaction .
+Between subsystem processing of seeds and subsystem user authentication-1 we observe:
+1.There is no energy interaction-No energy is transformed between two systems.
+2.There is no spatial interaction-No movements are noticed here.
+3.It involves data interaction-Asks for loading of seeds and water.
+4.It involves material interaction-Seeds and water are loaded.
+Between subsystem user authentication-1 and subsystem user authentication-2 we observe:
+1.There is energy interaction-Power transformation occurs between them.
+2.There is data interaction-Displays user once the entire task is done..
+3.There is no spatial interaction-No movements are noticed here.
+4.It doesn't involve material interaction-No transfer of things is noticed.
 
 ||Subsystem-3||
 |:---|:---|:---|
@@ -109,7 +127,16 @@ Between subsystem processing of seeds and subsystem user authentication-1 we obs
 |Spatial Interaction|No|No|
 
 ### Explanation:
-Between subsystem user authentication-2 and subsystem user authentication-1 we observe that there is energy interaction and data interaction but we observe that it doesn't involve spatial interaction and material interaction.Between subsystem user authentication-1 and subsystem processing of seeds we observe that there is no energy interaction and spatial interaction but we observe that it involves material interaction,data interaction. 
+Between subsystem user authentication-2 and subsystem user authentication-1 we observe:
+1.There is energy interaction-Power transformation occurs between them.
+2.There is data interaction-Displays user once the entire task is done..
+3.There is no spatial interaction-No movements are noticed here.
+4.It doesn't involve material interaction-No transfer of things is noticed.
+Between subsystem user authentication-1 and subsystem processing of seeds we observe:
+1.There is no energy interaction-No energy is transformed between two systems.
+2.There is no spatial interaction-No movements are noticed here.
+3.It involves data interaction-Asks for loading of seeds and water.
+4.It involves material interaction-Seeds and water are loaded.
 
 
 
