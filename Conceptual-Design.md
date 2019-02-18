@@ -91,6 +91,8 @@
 
 7. Turbine
 
+![](https://github.com/h-division-2018-2019-even/Repo-2/blob/master/New%20Doc%202019-02-18%2010.03.24_1.jpg?raw=true)
+
 ## Design 3
 1. Buzzer
 
@@ -103,6 +105,8 @@
 5.Tyres
 
 6.A cone with a adjustable mouth at bottom 
+
+
 
 ## Design 4
 1.Tyres
@@ -118,5 +122,7 @@
 6.Led
 
 7.seeds sowed through the plough 
+
+![](https://github.com/h-division-2018-2019-even/Repo-2/blob/master/New%20Doc%202019-02-18%2010.04.12_1.jpg?raw=true)
 
 
