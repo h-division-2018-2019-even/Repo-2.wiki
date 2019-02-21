@@ -97,6 +97,7 @@ Between subsystem user authentication-1 and subsystem processing of seeds we obs
 
 4.It involves material interaction-Seeds and water are loaded.
 
+
 Between subsystem processing of seeds and subsystem  user authentication-2 we observe:
 
 1.There is energy interaction-Power transformation occurs between them.
@@ -128,6 +129,7 @@ Between subsystem processing of seeds and subsystem user authentication-1 we obs
 
 4.It involves material interaction-Seeds and water are loaded.
 
+
 Between subsystem user authentication-1 and subsystem user authentication-2 we observe:
 
 1.There is energy interaction-Power transformation occurs between them.
@@ -157,6 +159,7 @@ Between subsystem user authentication-2 and subsystem user authentication-1 we o
 3.There is no spatial interaction-No movements are noticed here.
 
 4.It doesn't involve material interaction-No transfer of things is noticed.
+
 
 Between subsystem user authentication-1 and subsystem processing of seeds we observe:
 
