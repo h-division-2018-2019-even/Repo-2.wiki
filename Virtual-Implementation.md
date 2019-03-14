@@ -4,4 +4,4 @@
 
 ## Flow chart for subsystem-2(User authentication)
 
-<img width="596" alt="Capture 2" src="https://user-images.githubusercontent.com/46992509/54144944-dbf84a00-4452-11e9-9891-04cdcb086c3d.PNG">
+<img width="598" alt="2 subsystem" src="https://user-images.githubusercontent.com/46992509/54340636-d3279400-465d-11e9-91ff-b8a4b343d790.PNG">
