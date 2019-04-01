@@ -3,7 +3,8 @@
   
 ## Flow chart
 
-<img width="577" alt="Capture 1" src="https://user-images.githubusercontent.com/46992509/54144825-86bc3880-4452-11e9-8b47-16b60a50e85c.PNG">
+<img width="598" alt="Capture" src="https://user-images.githubusercontent.com/46992509/55335161-40d61b80-54b8-11e9-800d-b1e6719c4aed.PNG">
+
 
 
 ## Bill Of Material
