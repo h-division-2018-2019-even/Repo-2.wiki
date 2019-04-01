@@ -13,7 +13,8 @@
 ## Flow chart 
 
 <img width="598" alt="2 subsystem" src="https://user-images.githubusercontent.com/46992509/54340636-d3279400-465d-11e9-91ff-b8a4b343d790.PNG">
-## bill Of Material
 
+## bill Of Material
+![](https://github.com/h-division-2018-2019-even/Repo-2/blob/master/Screenshot%20(19).png)
 ## Circuit Diagram
 ![](https://github.com/h-division-2018-2019-even/Repo-2/blob/master/circuit1%20(1).png)
