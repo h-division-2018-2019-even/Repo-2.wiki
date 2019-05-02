@@ -9,6 +9,7 @@
 |4|LED|-|-|-|
 |5|one relay|-|-|-|
 |6|Chessy|Steel|Bended at edges|-|1/2 an hour|
+## Interaction details after building
 
 ## Code
 
