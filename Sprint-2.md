@@ -15,6 +15,26 @@
 |7|Water pump|-|-|-|
 |8|Battery|-|-|-|
 
+## Interaction details after building
+|| Between Subsystem-2 and||
+|:---|:---|:---|
+||Subsystem-1|
+|Energy Interaction|No|
+|Data Interaction|Yes|
+|Material Interaction|Yes|
+|Spatial Interaction|No|
+
+### Explanation:
+
+Between subsystem processing of seeds  and User authentication subsystem we observe:
+
+1.There is no energy interaction-No energy is transformed between two systems.
+
+2.There is no spatial interaction-No movements are noticed here.
+
+3.It involves data interaction-Asks for loading of seeds and water.
+
+4.It involve material interaction-Seeds and water are loaded.
 
 
 ## code
@@ -191,4 +211,4 @@ switch(data)
 ## Circuit Diagram
 ![](https://github.com/h-division-2018-2019-even/Repo-2/blob/master/circuit1%20(1).png)
 ## Image
-<img width="183" alt="Capture" src="https://user-images.githubusercontent.com/46992509/57064870-4e640880-6ce5-11e9-8a50-ce5efb3fb2c1.PNG">
+<img width="500" alt="Capture" src="https://user-images.githubusercontent.com/46992509/57064870-4e640880-6ce5-11e9-8a50-ce5efb3fb2c1.PNG">
