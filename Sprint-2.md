@@ -214,5 +214,7 @@ switch(data)
 <img width="200" alt="Capture" src="https://user-images.githubusercontent.com/46992509/57064870-4e640880-6ce5-11e9-8a50-ce5efb3fb2c1.PNG">
 ## Image for digging
 <img width="500" alt="Capture23" src="https://user-images.githubusercontent.com/46992509/57065778-1dd19e00-6ce8-11e9-869c-c3a3ebbd1a28.PNG">
+## Image for Watering
+<img width="579" alt="Capture4" src="https://user-images.githubusercontent.com/46992509/57066029-c122b300-6ce8-11e9-996f-5f92743fa752.PNG">
 
 
