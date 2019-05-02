@@ -1,5 +1,8 @@
 # Sub System 2(User authentication)
 ## Flow chart 
+
+<img width="591" alt="Capture1" src="https://user-images.githubusercontent.com/46992509/55335255-6c590600-54b8-11e9-8686-15f4ef24fad4.PNG">
+
 ## Fabrication plan
 |Part|Off the shelf part/custom-made or hand crafted part|Type of material|Fabrication process needed|Approximate time needed for fabrication|
 |:---|:---|:---|:---|:---|
@@ -13,7 +16,6 @@
 |8|Battery|-|-|-|
 
 
-<img width="591" alt="Capture1" src="https://user-images.githubusercontent.com/46992509/55335255-6c590600-54b8-11e9-8686-15f4ef24fad4.PNG">
 
 ## code
 void setup() 
