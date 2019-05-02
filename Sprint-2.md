@@ -212,3 +212,4 @@ switch(data)
 ![](https://github.com/h-division-2018-2019-even/Repo-2/blob/master/circuit1%20(1).png)
 ## Image
 <img width="500" alt="Capture" src="https://user-images.githubusercontent.com/46992509/57064870-4e640880-6ce5-11e9-8a50-ce5efb3fb2c1.PNG">
+## Image for digging
