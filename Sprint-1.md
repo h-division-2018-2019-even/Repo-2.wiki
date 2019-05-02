@@ -3,14 +3,47 @@
 ## Fabrication plan
 |Part|Off the shelf part/custom-made or hand crafted part|Type of material|Fabrication process needed|Approximate time needed for fabrication|
 |:---|:---|:---|:---|:---|
-|Wireless|9|++|+|-| 
-|Portable|4|+|-|0|
-|Water resistant|6|++|-|-|
-|User friendly|3|++|0|0|
-|Detecting Obstacles|8|-|++|++| 
-|+Score||37|25|8|
-|-Score||8|10|15|
-|Total||29|15|7|
+|1|10 rpm DC motor|-|-|-|
+|2|IR sensor|-|-|-|
+|3|Rotating disc|Acrylic|-|1 hour|
+|4|LED|-|-|-|
+|5|one relay|-|-|-|
+|6|Chessy|Steel|Bended at edges|-|1/2 an hour|
+
+## Code
+
+char forward(char data)
+{  char fa;
+   int a = digitalRead(7);
+   while(data!='S'&&data!='B'&&data!='F'&&data!='L'&&a!=0)
+   {
+       a = digitalRead(7);  
+      digitalWrite(en1,HIGH);
+      digitalWrite(en2,HIGH); 
+      digitalWrite(in1,LOW); 
+      digitalWrite(in2,HIGH);
+      digitalWrite(in3,LOW); 
+      digitalWrite(in4,HIGH);  
+      delay((10*100)/3);
+    botstop();
+      digitalWrite(12,HIGH);
+      digitalWrite(13,LOW);
+      delay(400);
+      digitalWrite(12,HIGH);
+      digitalWrite(13,HIGH); 
+      digitalWrite(10,HIGH);
+      digitalWrite(11,LOW);
+      delay(1000);
+      digitalWrite(10,HIGH);
+      digitalWrite(11,HIGH);
+      data=Serial.read();
+      fa=data;
+       a = digitalRead(7);
+      
+  }
+ 
+
+
 
   
 ## Flow chart
