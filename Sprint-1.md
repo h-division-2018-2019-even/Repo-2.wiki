@@ -10,6 +10,38 @@
 |5|one relay|-|-|-|
 |6|Chessy|Steel|Bended at edges|-|1/2 an hour|
 ## Interaction details after building
+||Subsystem-1||
+|:---|:---|:---|
+||Subsystem-2|
+|Energy Interaction|No|
+|Data Interaction|Yes|
+|Material Interaction|Yes|
+|Spatial Interaction|No|
+
+### Explanation:
+
+Between subsystem processing of seeds  and User authentication subsystem we observe:
+
+1.There is no energy interaction-No energy is transformed between two systems.
+
+2.There is no spatial interaction-No movements are noticed here.
+
+3.It involves data interaction-Asks for loading of seeds and water.
+
+4.It involve material interaction-Seeds and water are loaded.
+
+
+Between subsystem processing of seeds and subsystem  user authentication-2 we observe:
+
+1.There is energy interaction-Power transformation occurs between them.
+
+2.There is data interaction-Displays user once the entire task is done.
+
+3.There is spatial interaction-Moves in one direction,that is one degree of freedom it has.
+ 
+4.It doesn't involve material interaction-No transfer of things is noticed.
+
+
 
 ## Code
 
