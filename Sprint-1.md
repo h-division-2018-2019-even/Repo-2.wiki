@@ -1,6 +1,7 @@
 # Building phase
 # Sub System 1(Processing of seeds) 
-## 3-D Model
+## Fabrication plan
+
   
 ## Flow chart
 
