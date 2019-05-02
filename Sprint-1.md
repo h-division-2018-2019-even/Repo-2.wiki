@@ -1,6 +1,16 @@
 # Building phase
 # Sub System 1(Processing of seeds) 
 ## Fabrication plan
+|Part|Off the shelf part/custom-made or hand crafted part|Type of material|Fabrication process needed|Approximate time needed for fabrication|
+|:---|:---|:---|:---|:---|
+|Wireless|9|++|+|-| 
+|Portable|4|+|-|0|
+|Water resistant|6|++|-|-|
+|User friendly|3|++|0|0|
+|Detecting Obstacles|8|-|++|++| 
+|+Score||37|25|8|
+|-Score||8|10|15|
+|Total||29|15|7|
 
   
 ## Flow chart
