@@ -219,5 +219,10 @@ Image for digging
 
 <img width="579" alt="Capture4" src="https://user-images.githubusercontent.com/46992509/57066029-c122b300-6ce8-11e9-996f-5f92743fa752.PNG">
 
+## Functionality test plan
+||Planed inputs for the functions|Test procedure for checking function|Expected output for the function|Actual output after testing|Pass/Fail|
+|:---|:---|:---|:---|:---|:---|
+|1|Power|Directly connected to battery|Movement of wheels|Movement of Wheels|Pass|
+
 
 
