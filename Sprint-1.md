@@ -80,3 +80,8 @@ char forward(char data)
 ## Image
 <img width="500" alt="Capture2" src="https://user-images.githubusercontent.com/46992509/57064939-853a1e80-6ce5-11e9-9d0c-ddee351e73a9.PNG">
 
+## Functionality test plan
+||Planed inputs for the functions|Test procedure for checking function|Expected output for the function|Actual output after testing|Pass/Fail|
+|:---|:---|:---|:---|:---|:---|
+|1|Power|Using dc motor which is connected to arduino and connected to battery|Movement of disc|Movement of disc|Pass|
+|2|Power|Directly connected to battery|Watering|Watering|Pass|
