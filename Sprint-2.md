@@ -191,6 +191,7 @@ while(a==0)
   Serial.println(a);
 switch(data)
 {
+
   case 'R':if(a!=0)
           forward(data);
           break;
