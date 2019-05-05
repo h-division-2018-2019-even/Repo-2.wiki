@@ -1,4 +1,9 @@
+# The seed sowing bot is classified into 2 subsystems:
+1. Processing of seeds.
+2. User authentication.
 # Sub System 1(Processing of seeds) 
+## Circuit Diagram
+ 
 ## Flow chart
 
 <img width="598" alt="Capture" src="https://user-images.githubusercontent.com/46992509/55335161-40d61b80-54b8-11e9-800d-b1e6719c4aed.PNG">
@@ -9,6 +14,8 @@
 
 
 # Sub System 2(User authentication)
+## Circuit Diagram
+
 ## Flow chart 
 
 <img width="591" alt="Capture1" src="https://user-images.githubusercontent.com/46992509/55335255-6c590600-54b8-11e9-8686-15f4ef24fad4.PNG">
