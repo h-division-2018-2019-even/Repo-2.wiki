@@ -22,5 +22,3 @@
 
 ## Bill Of Material
 ![](https://github.com/h-division-2018-2019-even/Repo-2/blob/master/Screenshot%20(19).png)
-## Circuit Diagram
-![](https://github.com/h-division-2018-2019-even/Repo-2/blob/master/circuit1%20(1).png)
