@@ -10,7 +10,7 @@
 
 
 ## Bill Of Material
-![](https://github.com/h-division-2018-2019-even/Repo-2/blob/master/Screenshot%20(16).png)
+
 
 
 # Sub System 2(User authentication)
@@ -21,4 +21,4 @@
 <img width="591" alt="Capture1" src="https://user-images.githubusercontent.com/46992509/55335255-6c590600-54b8-11e9-8686-15f4ef24fad4.PNG">
 
 ## Bill Of Material
-![](https://github.com/h-division-2018-2019-even/Repo-2/blob/master/Screenshot%20(19).png)
+![](https://github.com/h-division-2018-2019-even/Repo-2/blob/master/Screenshot%20(34).png)
